@@ -1,42 +1,76 @@
 # 画词 · Huaci
 
-**看图找词，选好再复制。** 画词是一部中英双语的 AI 绘画提示词词典。想好画面却叫不出名字时，用自己的话搜一搜。它不替你生成图片，也不会把没选过的词写进提示词。
+**看图找词，选好再复制。** 画词是一本中英双语的 AI 绘画提示词词典，用自己的话就能搜。
 
-| 水彩 · 浅处透出纸色 | 油画 · 花叶留有笔触 | 植物蓝晒印相 · 用蓝与白显形 |
-| :--- | :--- | :--- |
-| ![水彩示意，浅色山茶花瓣和水痕](public/images/medium-2-thumb.webp) | ![油画示意，深绿色叶片有厚薄变化](public/images/medium-4-thumb.webp) | ![蓝晒示意，蓝底上留出花叶轮廓](public/images/look-cyanotype-thumb.webp) |
+**[在线体验](https://huaci-tools.pages.dev/)** · **[下载 ZIP](https://github.com/56HM4/huaci/archive/refs/heads/main.zip)** · [使用指南](使用指南.md) · [定制](定制教程.md)
 
-同一枝山茶，三种表达。以上及库内配图为 AI 生成或辅助制作的示意，另有程序排版的字样。图文与程序分开授权。
+![同一枝山茶的三种表达：水彩 watercolor、油画 oil painting、植物蓝晒印相 botanical cyanotype photogram。圆窗放大了左侧叶片的同一处叶脉。](docs/camellia.jpg)
 
-[第一次使用](使用指南.md) · [替词卡配图、添加自己的词](定制教程.md) · [许可说明](NOTICE.md) · [配图来源](图片来源.md) · [在线体验](https://huaci-tools.pages.dev/)
+**看左边那片叶子。** 水彩透出纸色，油画留下笔触，蓝晒把叶脉留成了一条白线。在画词里搜 `水彩和油画`，点「比较」→「拖线对比」，把分界线来回拖过叶片。[查看拖线示例](docs/compare.jpg)
 
-## 第一次打开
+**在电脑上离线用：** 完整解压 ZIP（约 324 MB），双击 **打开画词.html**。保留同目录的 `public` 文件夹。新版 Chrome 或 Edge 就能运行，无需安装画词、登录或填写密钥。
 
-1. 下载 ZIP，**完整解压**到普通文件夹。不要在压缩包里直接打开。
-2. 双击 **打开画词.html**，用新版 Chrome 或 Edge 打开。保留旁边的 `public` 文件夹。无需安装软件、登录、联网或填密钥。
-3. 搜 **水彩和油画**，点「比较」试试「拖线对比」。再搜 **木刻** 看中英词卡，打开详情，勾选想用的片段。点「＋」才会把整词加入工作区。
+## 试着组合光线和构图
 
-入口没有跳转时直接打开 `public/offline.html`，不要双击开发用的 `index.html`。草稿保存在当前浏览器；移动文件夹、换设备、升级或清理浏览器前，先导出重要草稿。
+1. **找光线。** 搜 `人物边缘发亮`。看看花瓣边缘那圈细亮的光，如果正是你想要的，点「＋」加入 **轮廓光**。
+2. **看构图。** 搜 `三分构图`，点「图解」。花瓶靠右边的分界线，左边就留出了空间。再加入 **三分法**。
+3. **复制。** 保持「纯词」格式，把语言切到 English，点「复制提示词」。手机上先点「已选」→「语言与格式」。
 
-## 分享版和在线版有什么不同？
+从空白草稿开始，中文是「三分法，轮廓光」，英文是：
 
-**2.0.1 分享版**保留 8 类、857 个主图库条目。751 个附示意图，106 个以中英词卡呈现。58 幅姿态和 145 个场景词的 437 幅场景图全部保留。另有 180 条可搜索的人物基础表达，不重复计入主图库。
+```text
+rule of thirds, rim lighting
+```
 
-- 部分配图的再分发范围尚未确认，所以不随包提供，也不从在线版自动补图。词卡写出辨认要点和英文词，仍可查找、比较、选词和复制。你能用自己的图片补上。
-- 发现、速览、精读、比较、沉浸都可使用。发现只选有图项；10 组读图练习均有配图。图解只叠在对应的底图上，拖线只用于可以叠放的同组图。
-- 各版草稿不自动同步。不附模型、第三方原作、个人素材或制作工程。
+![手机操作示例：用日常说法搜到轮廓光，打开三分法的构图辅助线，在已选区域切换为英文并预览两个词。](docs/from-words-to-light.jpg)
 
-## 修改与运行
+画词帮你找词，不生成图片。这里选的是构图和光线，所以结果里没有人物、花或花瓶。把这两个词和你想画的主体一起交给绘图工具即可。
 
-源码在 `public/`，原生 HTML、CSS、JavaScript。开发建议使用 Node.js 24 或更新版本。日常双击、基础检查和本机开发预览都不需要先安装 npm 依赖。
+## 离线分享版里有什么？
 
-~~~sh
+**2.0.1 分享版**收录 8 类、857 个主图库条目，其中 751 个有示意图，106 个用中英词卡呈现。145 个场景词的 437 幅图和 58 幅姿态图全部保留。另有 180 条可搜索的人物基础表达，不重复计入主图库。下载包不含生成模型、第三方原作或制作工程。
+
+- **随便逛逛：** 从「发现」开始，按「换一批」看新图。用速览挑图，切到精读看说明，也能比较或沉浸看图。10 组读图练习都附图。
+- **遇到词卡：** 部分图片的再分发范围还没确认，离线版不附这些图片，也不联网补图。搜 `木刻` 试试，词卡照样能选词、复制。也可以[换成自己的示例图](定制教程.md)。
+- **保留草稿：** 在线版和离线版不自动同步。换设备、移动文件夹、更新或清理浏览器前，先[导出当前草稿](使用指南.md#怎么把草稿带到另一台设备)。
+
+<details>
+<summary><strong>English · Quick start</strong></summary>
+
+Huaci is a visual dictionary for AI art prompts. The interface is in Chinese. Search in English or Chinese, compare examples and copy your selection in either language. Huaci does not generate images.
+
+[Try it online](https://huaci-tools.pages.dev/) or [download the ZIP](https://github.com/56HM4/huaci/archive/refs/heads/main.zip), extract the entire folder and open **打开画词.html** in Chrome or Edge. Keep the `public` folder in place.
+
+Try `rim lighting`, select **＋**, then choose **English** under **语言** and click **复制提示词** to copy. On narrow screens, open **已选** → **语言与格式** first. The [MIT license](LICENSE) covers the project's code, not its [dictionary and illustrations](CONTENT-LICENSE.md).
+
+</details>
+
+<details>
+<summary><strong>开发者：本机预览和修改源码</strong></summary>
+
+源码在 [public/](public/)，用原生 HTML、CSS 和 JavaScript 编写。建议用 Node.js 24 或更新版本。在项目根目录执行以下命令，不需要先安装 npm 依赖：
+
+```sh
 node check.mjs
 node serve.mjs
-~~~
+```
 
-打开 http://127.0.0.1:4418/，按 Ctrl+C 结束。修改源码后按[定制教程](定制教程.md)重建双击版。只添加个人图片、光线词条不用重建。
+打开 <http://127.0.0.1:4418/> 预览，按 Ctrl+C 停止。改完源码后按[定制教程](定制教程.md)重建离线版。只给词卡配图、添加个人光线词条，不用重建。
 
-## 许可
+</details>
 
-[MIT](LICENSE) 适用于自有程序代码。**词库、示意图、词卡文案与图解等内容不按 MIT 分发。** 在[内容许可](CONTENT-LICENSE.md)范围内，你可以修改和免费分享，使用选出的词写商业创作提示词。不要把整套内置内容或实质部分打包出售。涉及第三方作品和生成工具的使用请另核其条件。
+## 为什么做画词
+
+我希望查词的顺序能倒过来：先认出「就是这个效果」，再知道它叫什么。我把画词做成可以下载和修改的版本，也是希望你觉得「这张图不如我那张贴切」时，能真的把它换掉。
+
+由 [56HM4](https://github.com/56HM4) 发起并维护。如果某个说法没搜到，欢迎在 [Issues](https://github.com/56HM4/huaci/issues) 留下你搜的词和想看到的效果。请不要附上私人草稿或无权分享的图片。
+
+## 可以怎样使用和分享？
+
+- **程序代码**采用 [MIT](LICENSE)，署名为 Huaci contributors。修改和分发代码请保留版权及许可声明。
+- **选出的词和提示词**可以用于个人和商业创作，不必为每次输出署名。涉及第三方作品和绘图工具时，请另核相应条件。
+- **词库、词卡、图解和示意图**适用[画词内容许可 1.0](CONTENT-LICENSE.md)，不按 MIT 分发。免费分享时，请保留许可、来源与署名，标注「内容来源：画词 Huaci」，说明改动并沿用相同条件。未经另行授权，不得将整套内置内容或实质部分打包出售、设为付费访问或捆绑到付费产品中。
+
+配图含 AI 生成或辅助制作的示意图及程序排版的字样。图版和截图中的示例沿用内容许可。
+
+[使用范围对照](NOTICE.md) · [图片来源与署名](图片来源.md)
