@@ -1,0 +1,15 @@
+# Generated locally, not part of the share edition
+node_modules/
+*.log
+*.zip
+画词当前草稿.json
+画词恢复备份.json
+画词完整恢复归档-*.json
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+# Personal pictures are local unless you explicitly choose to share them.
+/public/mine/*
+!/public/mine/README.txt

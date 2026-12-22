@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "P01",
+    "title": "横坐窗台，一腿垂下",
+    "group": "单人",
+    "sub": "坐",
+    "src": "atlas-assets/poses/P01-full.webp",
+    "thumb": "atlas-assets/poses/P01-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "横坐在宽窗台上，一只脚踩在台面，膝盖屈起，一只手松松搭在膝上。另一条腿从台边垂下，头转向窗外。",
+        "en": "Sit sideways on a wide windowsill with one foot on the sill and one hand resting loosely on the raised knee. Let the other leg hang over the edge and turn to look out of the window."
+      },
+      {
+        "label": "机位",
+        "zh": "从人物斜前方略向下拍中远景。人物放在画面右侧，视线方向留空；保留窗台的台面和另一条腿垂过台沿的位置。",
+        "en": "Use a medium-long shot from a slight high angle off the front. Place the figure on the right with open space in the direction of the gaze. Include the surface of the sill and the point where the other leg drops over the edge."
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "title": "迎风按住帽檐",
+    "group": "单人",
+    "sub": "站",
+    "src": "atlas-assets/poses/P02-full.webp",
+    "thumb": "atlas-assets/poses/P02-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "迎风站稳，重心落在前脚，后脚脚跟轻轻抬起。稍低头，一手按住被风掀起的帽檐，另一只手向身后松松展开。",
+        "en": "Steady yourself into the wind with your weight on the leading foot and the trailing heel slightly raised. Dip your chin, press down the lifted brim of your hat with one hand, and let the other drift open behind you."
+      },
+      {
+        "label": "机位",
+        "zh": "竖幅，从舱内斜向明亮的甲板拍全身。舱门弧边留在近处，让帽檐上的手、被风吹开的衣摆和后脚跟都在框内。",
+        "en": "Frame the full figure vertically from inside the cabin, looking diagonally out onto the sunlit deck. Keep the curved doorway in the foreground and the hand on the brim, windblown shirt hem and raised heel inside the frame."
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "title": "侧枕软垫，手垂榻边",
+    "group": "单人",
+    "sub": "躺",
+    "src": "atlas-assets/poses/P03-full.webp",
+    "thumb": "atlas-assets/poses/P03-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "在长榻上侧身蜷卧，脸颊贴着软垫。靠外的前臂搭在座垫上，手腕伸过榻边，手指自然垂下。",
+        "en": "Curl up on one side on a daybed, cheek resting on a cushion. Rest the nearer forearm on the seat, with the wrist over the edge and the fingers hanging loose."
+      },
+      {
+        "label": "机位",
+        "zh": "镜头贴近榻面，从垂下的手前方拍过去。手在近处显得大，脸在手后仍清晰可见，身体向画面左侧延伸。",
+        "en": "Shoot from just in front of the hanging hand at seat height. Let the hand loom larger in the foreground, with the face clearly visible behind it and the body receding to the left."
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "title": "坐着抬臂，一手松搭前臂",
+    "group": "单人",
+    "sub": "坐",
+    "src": "atlas-assets/poses/P04-full.webp",
+    "thumb": "atlas-assets/poses/P04-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "坐着把一条腿松松搭在另一条腿上。双臂举过头顶轻轻伸展，一手举得更高，另一手搭在对侧前臂靠近手腕的地方；脸转向一侧，微微仰起。",
+        "en": "Sit with one leg resting loosely across the other. Raise both arms overhead in a gentle stretch, one hand higher than the other. Rest the lower hand lightly on the opposite forearm just below the wrist, turning the face to one side and tilting it slightly upward."
+      },
+      {
+        "label": "机位",
+        "zh": "竖幅近拍，抬起的膝盖占住右前景，鞋尖斜向左下。上方收进两只手，让弯起的手臂围住侧脸。",
+        "en": "Frame closely in portrait orientation, with the raised knee in the right foreground and the shoe pointing toward the lower left. Include both hands at the top so the bent arms frame the upturned profile."
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "title": "蹲在台阶上系鞋带",
+    "group": "单人",
+    "sub": "蹲与跪",
+    "src": "atlas-assets/poses/P05-full.webp",
+    "thumb": "atlas-assets/poses/P05-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "双脚一前一后踩在同一级台阶上，弯膝蹲低，后脚跟微抬。俯身低头，用双手捏住前脚鞋舌上方的鞋带，向两侧拉紧。",
+        "en": "Stagger the feet on the same step and drop into a crouch, with the trailing heel slightly raised. Lean forward, look down and pinch the laces above the front shoe’s tongue, drawing them apart."
+      },
+      {
+        "label": "机位",
+        "zh": "从台阶侧前方低处拍摄。让近处的鞋和双手落在画面下方，前后两只鞋、同一片踏面和低下的脸都看得见。",
+        "en": "Use a low front three-quarter view from the side of the step. Place the near shoe and both hands low in the frame, keeping both feet, their shared tread and the lowered face visible."
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "title": "坐在窗边，举起胶片对光看",
+    "group": "单人",
+    "sub": "坐",
+    "src": "atlas-assets/poses/P06-full.webp",
+    "thumb": "atlas-assets/poses/P06-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "靠坐在地上，一膝立起，另一条腿屈起向旁边落下。一肘支在立起的膝上，手指捏住胶片顶边，举到窗光前，微仰脸看垂下的影像；另一只手放松地搭在膝前。",
+        "en": "Sit on the floor with your back supported, one knee up and the other leg folded to the side. Rest an elbow on the raised knee and pinch the top edge of a filmstrip. Lift it into the window light and tip your face up to study the hanging frames. Let the other hand rest loosely across the knee."
+      },
+      {
+        "label": "机位",
+        "zh": "横幅，从坐姿侧前方平视。脸在左，胶片在右上方的亮窗前；把两者错开，下方收进支肘的膝盖和落地的双脚。",
+        "en": "Use a horizontal frame from a seated eye level, slightly in front and to one side. Place the face on the left and the filmstrip against the bright window at upper right, keeping them separate. Include the supporting knee and both feet on the floor."
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "title": "抱着花束，迎风小跑",
+    "group": "单人",
+    "sub": "走与跑",
+    "src": "atlas-assets/poses/P07-full.webp",
+    "thumb": "atlas-assets/poses/P07-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "身体略向前倾，小步跑起来。一手把花束拢在肋侧，另一手按住胸前被风掀起的包装纸；一脚落地时，另一条腿屈膝带到身后。",
+        "en": "Lean forward slightly and break into a light jog. Cradle the bouquet against the ribs with one arm and hold the loose wrapper against the chest with the other hand. As one foot lands, bend the other knee and let that foot trail behind."
+      },
+      {
+        "label": "机位",
+        "zh": "从街对面略偏侧前方拍全身。用长焦把街口和远处港湾拉近，让左边虚化的遮阳篷入画，人物前方留出奔跑的空间。",
+        "en": "Frame the whole figure from across the street, a little ahead of her side profile. Use a telephoto view to bring the harbor close behind the street corner, with a blurred awning on the left and room ahead for her to run into."
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "title": "侧卧托头，一手翻书",
+    "group": "单人",
+    "sub": "躺",
+    "src": "atlas-assets/poses/P08-full.webp",
+    "thumb": "atlas-assets/poses/P08-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "侧卧，双腿放松弯起，下侧手肘撑住，掌心托着脸颊。垂眼看身前摊开的书，另一只手弯肘往前，用指尖轻捏一页的外角，朝书脊翻起。",
+        "en": "Lie on one side with the legs loosely bent. Plant the lower elbow and rest the cheek in the palm. Look down at the open book in front of the body; bend the free arm forward, lightly pinch the outer corner of one page and lift it toward the spine."
+      },
+      {
+        "label": "机位",
+        "zh": "横幅，从人物身前略高处斜向下看。近处留出摊开的书和翘起的整张纸，后方同时收进翻书的手、托头的肘和侧卧的腰胯。",
+        "en": "Use a landscape frame from slightly above and in front of the figure. Give the open book and the arc of the turning page space in the foreground, with the turning hand, supporting elbow and sideways hips all in view beyond it."
+      }
+    ]
+  },
+  {
+    "id": "P09",
+    "title": "信读到一半，抬眼看人",
+    "group": "单人",
+    "sub": "半身动作",
+    "src": "atlas-assets/poses/P09-full.webp",
+    "thumb": "atlas-assets/poses/P09-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "双手捏着展开的信纸，停在胸前，一边略高。读到一半，手没有放下，脸稍稍侧过去，抬起眼睛看向纸外的人。",
+        "en": "Hold an unfolded letter at chest height with both hands, one edge slightly higher. Pause mid-read without lowering it; turn the face a little and lift the eyes toward someone beyond the page."
+      },
+      {
+        "label": "机位",
+        "zh": "从信纸外侧斜拍半身，镜头与坐着的人双眼接近同高。让纸的折痕、捏纸的两手和上方的眼神同时入镜，朝视线方向留一点空。",
+        "en": "Frame a half-length view obliquely from beyond the letter, close to seated eye level. Include the fold in the paper, both hands holding it and the eyes above it, leaving a little room in the direction of the gaze."
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "title": "仰面浮水，一腿伸一腿屈",
+    "group": "单人",
+    "sub": "躺",
+    "src": "atlas-assets/poses/P10-full.webp",
+    "thumb": "atlas-assets/poses/P10-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "闭眼仰浮，双臂向两侧张开、掌心向上。一条腿伸长沉在水里，另一条腿轻轻屈起，让膝头露出水面。",
+        "en": "Float on your back with your eyes closed and arms spread, palms up. Let one leg extend below the surface and bend the other until the knee breaks the water."
+      },
+      {
+        "label": "机位",
+        "zh": "从脚端斜上方拍横幅全身。伸长的脚在左下，脸在右上；把两只手和膝头周围的水线收进画面。",
+        "en": "Frame the whole figure horizontally from above the foot end. Place the extended foot at lower left and the face at upper right, including both hands and the waterline around the bent knee."
+      }
+    ]
+  },
+  {
+    "id": "P11",
+    "title": "倚着沙发坐地，一手搭膝",
+    "group": "单人",
+    "sub": "坐",
+    "src": "atlas-assets/poses/P11-full.webp",
+    "thumb": "atlas-assets/poses/P11-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "坐在地上，背靠沙发，一条腿松松伸出，脚跟着地；另一条腿屈起，鞋底踩稳。一条前臂搭在膝头，手腕自然垂下；另一手在身侧撑地，抬眼望向一侧。",
+        "en": "Sit on the floor with your back against the sofa. Extend one leg loosely, heel down, and bend the other with the sole planted. Drape a forearm over the raised knee, letting the wrist hang. Rest the other hand on the floor beside you and look up to one side."
+      },
+      {
+        "label": "机位",
+        "zh": "从斜前方取横幅全身。近处鞋底斜朝镜头，从左下角把视线引向右上方的脸；搭膝与撑地的两只手都入画。",
+        "en": "Frame the whole figure horizontally from a front three-quarter angle. The near sole faces obliquely toward the camera, leading from the lower left toward the face at upper right. Include both the draped hand and the supporting one."
+      }
+    ]
+  },
+  {
+    "id": "P12",
+    "title": "转过街角，衣摆扬向身后",
+    "group": "单人",
+    "sub": "走与跑",
+    "src": "atlas-assets/poses/P12-full.webp",
+    "thumb": "atlas-assets/poses/P12-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "转过街角向前迈步，前脚踩稳，后脚提跟。双手轻拢两侧衣襟，头随肩膀转向身后，敞开的衣摆扬在后方。",
+        "en": "Step around a corner, planting the front foot as the trailing heel lifts. Hold the two lapels lightly and turn your head with your shoulders to glance back, the open coat hem sweeping behind."
+      },
+      {
+        "label": "机位",
+        "zh": "从街角侧前方竖幅拍全身。左边留一小段近墙，让扬起的衣摆和双脚都与背景分开，脚下保留一段完整路面。",
+        "en": "Use a full-length portrait frame from just ahead and to one side of the corner. Keep a narrow strip of the near wall on the left, separate the coat hem and both shoes from the background, and leave an unbroken stretch of pavement below."
+      }
+    ]
+  },
+  {
+    "id": "P13",
+    "title": "从矮台轻跃下",
+    "group": "单人",
+    "sub": "飞与腾空",
+    "src": "atlas-assets/poses/P13-full.webp",
+    "thumb": "atlas-assets/poses/P13-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "从矮台边轻轻跃下，一脚向前下方探去准备落地，另一条腿向后松松屈起。双臂自然分向两侧保持平衡，目光落向地面。",
+        "en": "Hop down from a low ledge, reaching one foot forward and down to land while the other leg bends loosely behind. Spread the arms gently for balance and look down toward the landing spot."
+      },
+      {
+        "label": "机位",
+        "zh": "从侧前方拍全身，左边留出起跳的矮台，下方留出接近地面的前鞋、可见的地面和其上的斜影，定格在落地前。",
+        "en": "Frame the whole figure from a front three-quarter angle. Include the low ledge on the left, the leading shoe just above the pavement and the slanting shadow across the ground to catch the instant before landing."
+      }
+    ]
+  },
+  {
+    "id": "P14",
+    "title": "一脚蘸水，弓身卷起裤脚",
+    "group": "单人",
+    "sub": "坐",
+    "src": "atlas-assets/poses/P14-full.webp",
+    "thumb": "atlas-assets/poses/P14-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "侧坐在边沿，一侧膝盖收向胸前，脚踩在身边；另一条腿放松垂下，让脚尖轻触水面。低头弓身，两手各捏住收起那条腿的裤脚一侧，往上卷。",
+        "en": "Sit sideways on an edge, drawing one knee toward your chest with that foot beside you. Let the other leg hang, toes just touching the water. Bend forward and look down, pinching either side of the raised leg’s trouser cuff to roll it up."
+      },
+      {
+        "label": "机位",
+        "zh": "从人物斜前方竖拍，栈桥边从近处斜向远处。把卷裤脚的手和膝头放在上半幅，垂下的脚与脚尖处的水纹留在下方。",
+        "en": "Frame vertically from a front three-quarter angle, with the jetty edge receding diagonally. Keep the hands at the cuff and the raised knee in the upper half, and the hanging foot and ripples below."
+      }
+    ]
+  },
+  {
+    "id": "P15",
+    "title": "抬手遮眉，迎着光望远",
+    "group": "单人",
+    "sub": "半身动作",
+    "src": "atlas-assets/poses/P15-full.webp",
+    "thumb": "atlas-assets/poses/P15-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "偏过脸望向远处，把一手举到额前，手掌近乎水平，手指并拢遮光。肘向外打开，眼睛从手下看出去。",
+        "en": "Turn your face toward the distance. Lift one hand just above the brow, holding it nearly flat with the fingers together to shade the eyes. Angle the elbow outward and look out from beneath the hand."
+      },
+      {
+        "label": "机位",
+        "zh": "从脸的斜侧面平视拍竖幅，取上半身。让手的下缘高于眼睛，留全抬起的肘，使手投在眼周的影子与侧脸轮廓都能看清。",
+        "en": "Shoot a vertical upper-body portrait at eye level from a three-quarter side angle. Hold the lower edge of the hand above the eyes; include the raised elbow and show the hand’s shadow across the eyes without losing the facial outline."
+      }
+    ]
+  },
+  {
+    "id": "P16",
+    "title": "扶住矮墙，探身闻花",
+    "group": "单人",
+    "sub": "站",
+    "src": "atlas-assets/poses/P16-full.webp",
+    "thumb": "atlas-assets/poses/P16-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "站在矮墙前，两脚略微错开，双手分开撑在墙顶。髋部留在后面，上身朝前倾，肩膀放松；侧过脸闭上眼，让鼻尖靠近花瓣。",
+        "en": "Stand with the feet slightly staggered and both hands set apart on top of a low wall. Keep the hips back as the upper body leans forward. Relax the shoulders, angle the face toward the flower and close the eyes near the petals."
+      },
+      {
+        "label": "机位",
+        "zh": "从侧面横拍全身，矮墙沿斜线退远。画面收进落地的双脚和撑墙的两手，让侧脸与花之间留一道亮缝。",
+        "en": "Use a horizontal full-length side view, with the wall receding diagonally. Include both grounded feet and both supporting hands, leaving a sliver of light between the profile and the blossom."
+      }
+    ]
+  },
+  {
+    "id": "P17",
+    "title": "双臂展开，推开两扇木窗板",
+    "group": "单人",
+    "sub": "半身动作",
+    "src": "atlas-assets/poses/P17-full.webp",
+    "thumb": "atlas-assets/poses/P17-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "站在窗内，双臂向两侧打开，一手推住一扇木窗板。两手一高一低，指尖朝上，肩膀随之倾斜；上身略向外探，转脸望向较低那只手的一侧。",
+        "en": "Stand inside the window and spread the arms to press one shutter with each palm. Keep one hand higher than the other, fingers upward, and let the shoulders tilt. Lean out slightly and turn toward the side of the lower hand."
+      },
+      {
+        "label": "机位",
+        "zh": "从窗外正对窗口，略低于人物眼睛横拍腰部以上。下边收进窗台，两边各留一段窗板，能从肩沿着手臂看到手掌抵住木板的位置。",
+        "en": "Shoot horizontally from outside the window, facing it from just below eye level. Frame from the waist up with the sill along the bottom and a strip of shutter at each side; keep each arm traceable from shoulder to palm contact."
+      }
+    ]
+  },
+  {
+    "id": "P18",
+    "title": "一手握吊环，身体随车轻晃",
+    "group": "单人",
+    "sub": "站",
+    "src": "atlas-assets/poses/P18-full.webp",
+    "thumb": "atlas-assets/poses/P18-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "两脚分开，一手举起握住头顶一侧的吊环，肘部松松朝外。另一臂垂在髋边，身体微微斜过去，脸偏向没有举手的那一侧。",
+        "en": "Stand with the feet apart. Raise one hand to a strap beside and above your head, keeping that elbow loose and out to the side. Let the other arm hang by the hip; lean a little and tip your face toward the side of the lowered arm."
+      },
+      {
+        "label": "机位",
+        "zh": "从过道斜前方竖拍全身，近处留一道深色门框。上边收进吊环和横杆，下边留出两脚和地板，使手臂与头之间的空隙可见。",
+        "en": "Frame the full figure vertically from the aisle at a slight front angle. Leave a dark doorjamb close to one edge; include the strap and rail above and the shoes and floor below. Keep the gap between the raised arm and the head clear."
+      }
+    ]
+  },
+  {
+    "id": "P19",
+    "title": "提着收拢的伞，一步跨过积水",
+    "group": "单人",
+    "sub": "走与跑",
+    "src": "atlas-assets/poses/P19-full.webp",
+    "thumb": "atlas-assets/poses/P19-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "低头看着落脚处，跨出一大步。前脚在积水另一侧踩实，后脚跟抬起，前脚掌还压着这边的路沿。一手把收好的伞带在身后，另一臂松松向前摆。",
+        "en": "Look down at the landing spot and take a long step. Plant the leading foot across the puddle; lift the back heel while its forefoot still presses on the near curb. Carry a closed umbrella low behind you and swing the other arm loosely forward."
+      },
+      {
+        "label": "机位",
+        "zh": "从侧面低处横拍全身。两只鞋落在画面下方的两段路面上，中间留出水面的反光；伞尖与后腿错开。",
+        "en": "Shoot a horizontal full-length profile from low beside the street. Place the two shoes on separate stretches of pavement near the bottom, with reflected light on the water between them. Keep the umbrella tip clear of the rear leg."
+      }
+    ]
+  },
+  {
+    "id": "P20",
+    "title": "一手提裙，跨上石阶",
+    "group": "单人",
+    "sub": "走与跑",
+    "src": "atlas-assets/poses/P20-full.webp",
+    "thumb": "atlas-assets/poses/P20-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "一手提起迈步一侧的裙摆，前脚踩上高一级台阶，后脚蹬地提跟；上身随着步子向前，抬眼望向阶上。",
+        "en": "Gather the skirt on the stepping side. Plant the front foot on the higher tread, push off the lower one with the rear heel raised, and look up the stairs."
+      },
+      {
+        "label": "机位",
+        "zh": "从台阶下方斜侧仰拍全身，让提裙的手、弯起的膝盖和两级踏面都露出来。",
+        "en": "Shoot the full figure obliquely from below the stairs so the gathering hand, bent knee and both treads are visible."
+      }
+    ]
+  },
+  {
+    "id": "P21",
+    "title": "蹲低，和台上的猫对看",
+    "group": "单人",
+    "sub": "蹲与跪",
+    "src": "atlas-assets/poses/P21-full.webp",
+    "thumb": "atlas-assets/poses/P21-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "双脚踩稳，蹲到与台上小猫视线相近的高度；前臂搭在膝上，手自然垂下，稍稍探身看它。",
+        "en": "Squat with both feet planted until the cat on the ledge is close to eye level. Rest the forearms on the knees, let the hands hang and lean in slightly."
+      },
+      {
+        "label": "机位",
+        "zh": "把镜头降到蹲下后的脸旁，从侧面拍全身，让两张侧脸之间留一小段空隙。",
+        "en": "Bring the camera down to the crouching subject’s face level. Shoot from the side with the whole figure visible and a small gap between the profiles."
+      }
+    ]
+  },
+  {
+    "id": "P22",
+    "title": "踮起脚，从墙头探望",
+    "group": "单人",
+    "sub": "站",
+    "src": "atlas-assets/poses/P22-full.webp",
+    "thumb": "atlas-assets/poses/P22-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "双脚以前掌着地，鞋跟提起。手指搭住墙沿，屈肘略向前倾，让眼睛刚越过墙头，看向另一边。",
+        "en": "Rise onto the balls of both feet. Rest your fingertips on the top of the wall and lean forward on bent elbows just enough to see over it."
+      },
+      {
+        "label": "机位",
+        "zh": "在人物这一侧沿墙斜拍全身，把墙顶、脸的侧面和两只离地的鞋跟留在同一竖幅里。",
+        "en": "Shoot the full figure obliquely along the near side of the wall. Include its top, the face in profile and the space under both heels."
+      }
+    ]
+  },
+  {
+    "id": "P23",
+    "title": "偏过脸，一手按住被吹乱的头发",
+    "group": "单人",
+    "sub": "站",
+    "src": "atlas-assets/poses/P23-full.webp",
+    "thumb": "atlas-assets/poses/P23-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "双脚分开站稳，偏过脸，用一只手拢住耳边被风吹起的头发，另一只手自然垂在腿旁。",
+        "en": "Stand with your feet apart. Turn your face aside and hold the windblown hair beside one ear with one hand. Let the other hand hang loosely beside your thigh."
+      },
+      {
+        "label": "机位",
+        "zh": "从斜前方拍竖幅全身，让扬起的发梢落在亮天空前，按发的手肘与下垂的手都露出轮廓。",
+        "en": "Frame the full figure vertically from the front at a slight angle. Set the windblown hair against the pale sky and keep both the raised elbow and lowered hand clear in silhouette."
+      }
+    ]
+  },
+  {
+    "id": "P24",
+    "title": "低身从布下穿过，向前迈一步",
+    "group": "单人",
+    "sub": "走与跑",
+    "src": "atlas-assets/poses/P24-full.webp",
+    "thumb": "atlas-assets/poses/P24-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "一脚向前迈出，后脚抬跟，屈膝俯身。用一手把垂下的布边托到头顶上方，低头从布下钻过；另一臂自然往身后展开，脸朝向前面的空处。",
+        "en": "Step forward with the back heel lifted, bending the knees and dipping the torso. Lift the edge of a hanging cloth just above your head with one hand and duck underneath it. Let the other arm open behind you and face the clear space ahead."
+      },
+      {
+        "label": "机位",
+        "zh": "从出口一侧斜向人物拍全身横幅，让布从画面上沿斜斜压下。头、托布的手和向前迈出的脚都从布下露出来。",
+        "en": "Frame the whole figure horizontally from a slight angle near the exit, with the fabric cutting diagonally across the top edge. Keep the face, the supporting hand and the leading foot visible below its edge."
+      }
+    ]
+  },
+  {
+    "id": "P25",
+    "title": "跳进双格，屈膝落稳",
+    "group": "单人",
+    "sub": "蹲与跪",
+    "src": "atlas-assets/poses/P25-full.webp",
+    "thumb": "atlas-assets/poses/P25-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "双脚分开落进相邻的两个方格，屈膝缓冲；上身略向前，两手悬在膝旁，低头看落点。",
+        "en": "Land with one foot in each of two adjacent squares and bend the knees to absorb the impact. Lean forward slightly, hands hovering beside the knees, and look down at the landing."
+      },
+      {
+        "label": "机位",
+        "zh": "从人物正前上方俯拍，让两只脚分别落在哪一格、中间的分隔线和弯曲的膝盖都看得见。",
+        "en": "Shoot steeply down from in front, showing each foot inside its square, the chalk divider between the shoes and both bent knees."
+      }
+    ]
+  },
+  {
+    "id": "P26",
+    "title": "向前走，把外套搭在一边肩上",
+    "group": "单人",
+    "sub": "走与跑",
+    "src": "atlas-assets/poses/P26-full.webp",
+    "thumb": "atlas-assets/poses/P26-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "向前走，把外套随手搭在一边肩上。用同侧的手在肩前轻轻勾住衣料，让衣身垂在背后；另一只手松开，随步子自然摆动。",
+        "en": "Walk forward with a jacket slung over one shoulder. Lightly hook the fabric in front of that shoulder with the same hand, letting the jacket hang behind. Leave the other hand loose so the arm swings with the step."
+      },
+      {
+        "label": "机位",
+        "zh": "从斜前方拍竖幅全身，让搭外套的肩、肩前的手和垂下的空袖都露出来。把另一条手臂留在身体轮廓外，两只鞋都收进画面。",
+        "en": "Take a vertical full-length view from the front at a slight angle. Show the shoulder carrying the jacket, the hand in front of it and the empty sleeve hanging back. Keep the free arm clear of the torso and both shoes in frame."
+      }
+    ]
+  },
+  {
+    "id": "P27",
+    "title": "一膝着地，搭着另一膝抬眼",
+    "group": "单人",
+    "sub": "蹲与跪",
+    "src": "atlas-assets/poses/P27-full.webp",
+    "thumb": "atlas-assets/poses/P27-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "一膝着地，小腿向后折；另一只脚踩平，膝盖立起。一条前臂搭着高膝，手腕放松垂下；另一手顺着低侧大腿放平。抬眼看向斜上方。",
+        "en": "Kneel on one knee with the shin tucked behind and the other foot planted. Drape one forearm over the raised knee and let the wrist hang. Rest the other hand along the lower thigh and look slightly upward."
+      },
+      {
+        "label": "机位",
+        "zh": "把镜头降到接近半跪人物的脸，从斜前方拍方幅全身。让着地的膝、立起的膝和后方收起的鞋都留在画面里。",
+        "en": "Bring the camera down near the kneeling subject’s face level. Frame the full figure in a square from the front at a slight angle, keeping the grounded knee, raised knee and tucked shoe in view."
+      }
+    ]
+  },
+  {
+    "id": "P28",
+    "title": "反坐椅子，搭着椅背偏头听",
+    "group": "单人",
+    "sub": "坐",
+    "src": "atlas-assets/poses/P28-full.webp",
+    "thumb": "atlas-assets/poses/P28-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "面朝椅背跨坐，双脚在椅子两侧踩稳。前臂搭在椅背上，让一只手垂在靠背前，另一只手轻搭对侧肘旁。脸偏向一边，像在听旁人说话。",
+        "en": "Straddle the chair facing its back, feet planted on either side. Rest your forearms across the backrest. Let one hand hang in front of it and place the other hand near the opposite elbow. Turn your face slightly as if listening."
+      },
+      {
+        "label": "机位",
+        "zh": "从椅背正前方拍竖幅全身。椅框挡住腰，双膝和鞋露在框外，垂着的手落在椅背的干净底色上。",
+        "en": "Frame the whole figure vertically from in front of the backrest. Let it hide the waist while the knees and shoes flank it, and let the dangling hand stand out against the plain chair back."
+      }
+    ]
+  },
+  {
+    "id": "P29",
+    "title": "盘腿撑地，仰头回应",
+    "group": "单人",
+    "sub": "坐",
+    "src": "atlas-assets/poses/P29-full.webp",
+    "thumb": "atlas-assets/poses/P29-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "盘腿坐，脚踝松松交叠。一手撑在臀侧偏后，身体稍后靠，另一手搭腿。仰脸看向斜上方，嘴微张，像在回应。",
+        "en": "Sit cross-legged with the ankles loosely crossed. Brace one hand just behind the hip and lean back a little, resting the other hand on your leg. Lift your face and look up at an angle, lips slightly parted as if about to reply."
+      },
+      {
+        "label": "机位",
+        "zh": "从人物斜上方俯拍全身，只用地面作背景。两膝分开，留出支撑手周围的空地，不要把手藏在身后。",
+        "en": "Look steeply down from above and slightly in front. Frame the whole figure against the ground, keeping the knees apart and a patch of clear floor around the supporting hand."
+      }
+    ]
+  },
+  {
+    "id": "P30",
+    "title": "探出船舷，指尖触水",
+    "group": "单人",
+    "sub": "半身动作",
+    "src": "atlas-assets/poses/P30-full.webp",
+    "thumb": "atlas-assets/poses/P30-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "一手撑住船沿，上身向水面倾，另一臂伸到船外。低头轻闭双眼，手腕放松，指尖刚好触水，水纹从接触处一圈圈散开。",
+        "en": "Brace one hand on the gunwale and lean out, letting the other arm reach over the water. Bow your head, eyes softly closed and wrist relaxed, with the fingertips just touching the surface and ripples spreading out in rings."
+      },
+      {
+        "label": "机位",
+        "zh": "从船外略高于近侧船沿的位置横拍，让船沿顶面斜着切入前景，挡住下半身；同时收进侧脸、指尖和水纹。",
+        "en": "Shoot horizontally from outside the boat, just above the near gunwale. Its top edge cuts diagonally through the foreground and hides the lower body. Include the profile, fingertips and ripples in one frame."
+      }
+    ]
+  },
+  {
+    "id": "P31",
+    "title": "仰躺着，从头顶倒看脸",
+    "group": "单人",
+    "sub": "躺",
+    "src": "atlas-assets/poses/P31-full.webp",
+    "thumb": "atlas-assets/poses/P31-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "平躺，后脑和两肩都靠在垫面上。一手放在腹前，另一臂向头侧弯曲，掌心朝上放松；脸朝上方。",
+        "en": "Lie on your back with the back of your head and both shoulders supported. Rest one hand on your abdomen; bend the other arm toward the side of your head, palm up and relaxed. Face upward."
+      },
+      {
+        "label": "机位",
+        "zh": "从头顶外侧向下拍竖幅，头发靠画面下缘，脸倒置，躯干朝上延伸。至少拍到腰腹，头旁摊开的手完整入画。",
+        "en": "Shoot vertically down from just beyond the crown. Place the hair near the lower edge, the face upside down and the torso extending upward. Frame at least as far as the waist, including the entire open hand beside the head."
+      }
+    ]
+  },
+  {
+    "id": "P32",
+    "title": "仰躺屈膝，把双脚搭在墙上",
+    "group": "单人",
+    "sub": "躺",
+    "src": "atlas-assets/poses/P32-full.webp",
+    "thumb": "atlas-assets/poses/P32-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "仰躺在墙边，把膝盖弯起来，两只脚一高一低抵着墙。一只手松松搭在腹前，另一臂弯过头侧，手放在地上；脸朝旁边略转。",
+        "en": "Lie on your back beside a wall, knees bent and feet resting against the wall at different heights. Rest one hand on your abdomen and bend the other arm beside your head, hand resting on the floor. Turn your face slightly to the side."
+      },
+      {
+        "label": "机位",
+        "zh": "从身体侧面略高处横拍，让脚在左、脸在右。把墙脚线和地面一起收进来，能同时看清脚在墙上、头肩和手在地上。",
+        "en": "Shoot horizontally from slightly above the side of the body, feet to the left and face to the right. Include the baseboard and the floor so the feet against the wall and the head, shoulders and hand on the floor can be seen together."
+      }
+    ]
+  },
+  {
+    "id": "P33",
+    "title": "脸颊枕在前臂上，抬眼看人",
+    "group": "单人",
+    "sub": "半身动作",
+    "src": "atlas-assets/poses/P33-full.webp",
+    "thumb": "atlas-assets/poses/P33-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "把一条前臂横放在台面，手指自然摊开。侧过头把脸颊枕在这条手臂上，不抬起头，只抬眼看人。",
+        "en": "Lay one forearm across the surface with the fingers at ease. Turn your head and rest a cheek on the forearm. Look up toward the viewer without lifting your head."
+      },
+      {
+        "label": "机位",
+        "zh": "从台面对面贴着台沿拍横幅近景。让横着的衣袖从手腕连到肘部，用侧脸贴住衣袖的地方交代承重。",
+        "en": "Take a wide close shot from across the counter, with the camera just above its edge. Follow the sleeve continuously from wrist to elbow and show where the cheek presses into it."
+      }
+    ]
+  },
+  {
+    "id": "P34",
+    "title": "侧身蜷卧，一手轻搭膝头",
+    "group": "单人",
+    "sub": "躺",
+    "src": "atlas-assets/poses/P34-full.webp",
+    "thumb": "atlas-assets/poses/P34-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "侧躺在垫面上，双膝收向身前，脚踝前后错开。下侧手臂弯到头旁，脸侧靠着枕头与手臂；另一手自然搁在上侧膝头，闭眼放松。",
+        "en": "Lie on your side and draw both knees toward the front of the body, with the ankles slightly staggered. Bend the lower arm beside the head and let the cheek settle against the pillow and arm. Rest the other hand on the upper knee and close the eyes."
+      },
+      {
+        "label": "机位",
+        "zh": "从垫面正上方俯拍方幅全身。头在右上，脚在左下，背部的弧线、弯膝和错开的袜脚都留在垫面内。",
+        "en": "Shoot the whole figure in a square frame directly above the mattress. Place the head in the upper right and the feet in the lower left, keeping the curve of the back, folded knees and offset socked feet within the cushion."
+      }
+    ]
+  },
+  {
+    "id": "P35",
+    "title": "拨开帘边，侧身探脸",
+    "group": "单人",
+    "sub": "半身动作",
+    "src": "atlas-assets/poses/P35-full.webp",
+    "thumb": "atlas-assets/poses/P35-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "一手在胸前轻拢帘边。从画面左侧的帘后向右探出头和一侧肩膀，脸略斜，眼睛回望画面左侧。",
+        "en": "Gather the curtain edge lightly at chest height with one hand. Lean the head and one shoulder out to the right from behind the curtain on the left of the frame. Tilt the face slightly and glance back to frame left."
+      },
+      {
+        "label": "机位",
+        "zh": "从帘外平视拍竖幅近景。让近处的布挡住一侧身体，但不要盖住眼睛或拢住帘边的手；脸与门框之间留一线光。",
+        "en": "Take a vertical eye-level close shot from outside the curtain. Let the near cloth block one side of the body without covering the eyes or the hand holding its edge. Leave a little light between the face and the door frame."
+      }
+    ]
+  },
+  {
+    "id": "P36",
+    "title": "轻吹蒲公英，看种子飘走",
+    "group": "单人",
+    "sub": "半身动作",
+    "src": "atlas-assets/poses/P36-full.webp",
+    "thumb": "atlas-assets/poses/P36-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "一手捏住花茎，让蒲公英停在嘴前，保持一小段距离。嘴唇轻轻收拢，朝绒球吹气，目光沿着飘走的种子看出去。",
+        "en": "Pinch the stem of a dandelion and hold it a short distance in front of your mouth. Purse your lips slightly to blow across the seed head and let your gaze follow the drifting seeds."
+      },
+      {
+        "label": "机位",
+        "zh": "从侧面平视拍横幅近景。把嘴唇和花头放在相近的高度，朝右上方留一片干净背景，让飘走的种子从花头旁分开。",
+        "en": "Take an eye-level profile close-up in landscape format. Frame the lips and seed head at nearly the same height. Leave open space above and to the right for the seeds drifting away from the flower."
+      }
+    ]
+  },
+  {
+    "id": "P37",
+    "title": "放低墨镜，抬眼看你",
+    "group": "单人",
+    "sub": "半身动作",
+    "src": "atlas-assets/poses/P37-full.webp",
+    "thumb": "atlas-assets/poses/P37-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "一侧肩膀朝向镜头，下巴稍收。用一只手捏住墨镜外角，往鼻梁下方轻轻一带，眼睛从镜框上沿看过来。",
+        "en": "Angle one shoulder toward the camera and tuck the chin slightly. Pinch the outer corner of the sunglasses with one hand, ease them down the nose, and look back over the top rim."
+      },
+      {
+        "label": "机位",
+        "zh": "从靠近镜头的肩膀一侧，平视拍竖幅近景。把眼睛放在画面上半部，与镜片上沿分开；收全捏镜框的手，让前臂从画面下缘伸入。",
+        "en": "Shoot a vertical close portrait at eye level from the near shoulder. Keep the eyes in the upper half, the whole hand in frame with the forearm entering from below, and both eyes distinct from the upper rim."
+      }
+    ]
+  },
+  {
+    "id": "D01",
+    "title": "错肩背靠背，各看一侧",
+    "group": "双人",
+    "sub": "并列与错位",
+    "src": "atlas-assets/poses/D01-full.webp",
+    "thumb": "atlas-assets/poses/D01-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 和 B 错开半个肩位，轻轻背靠背站着。各把重心放在一条腿上，另一膝放松；一手插袋，一手垂下。A 望左，B 略抬下巴望右。",
+        "en": "A and B stand back to back with a slight shoulder offset. Each rests their weight on one leg, relaxes the other knee, slips one hand into a pocket and lets the other hang. A looks left; B lifts their chin slightly and looks right."
+      },
+      {
+        "label": "机位",
+        "zh": "平视拍两人全身，从略偏正面的一侧看过去，让肩背相接处、两张侧脸和脚下的重心都看得见。",
+        "en": "Frame both figures full length at eye level from a slight front angle, keeping their back-to-back contact, profiles and weight-bearing legs visible."
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "title": "后人从前人肩侧探出",
+    "group": "双人",
+    "sub": "并列与错位",
+    "src": "atlas-assets/poses/D02-full.webp",
+    "thumb": "atlas-assets/poses/D02-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 自然面向前方；B 站在 A 身后，向一侧探身，让脸刚好露在 A 的肩旁。",
+        "en": "A faces forward. B leans out from directly behind A, just far enough for their face to appear beside A’s shoulder."
+      },
+      {
+        "label": "机位",
+        "zh": "从两人正面平视取半身，让肩膀重叠、两张脸错开。",
+        "en": "Frame both from the front at eye level. Overlap the shoulders but give each face its own space."
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "title": "错身相望",
+    "group": "双人",
+    "sub": "并列与错位",
+    "src": "atlas-assets/poses/D03-full.webp",
+    "thumb": "atlas-assets/poses/D03-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 和 B 在相邻的路线上朝相反方向迈步。A 走过 B 身侧时，肩膀随头部略转；B 也侧过脸与 A 短暂对视，手臂仍随步子摆动。",
+        "en": "A and B walk in opposite directions on adjacent paths. As A passes B, A turns their shoulders slightly with their head. B glances sideways to meet A’s gaze, their arms still swinging with the stride."
+      },
+      {
+        "label": "机位",
+        "zh": "横幅，平视拍全身。A 在画面左侧背向镜头走远，B 在右侧迎面走来；留出中间的空隙，把两人的侧脸和错开的脚步拍进去。",
+        "en": "Use a full-length landscape shot at eye level. A walks away on the left of frame; B approaches on the right. Leave space between them so both profiles and staggered strides read clearly."
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "title": "一坐一站，俯身搭椅背",
+    "group": "双人",
+    "sub": "高低与呼应",
+    "src": "atlas-assets/poses/D04-full.webp",
+    "thumb": "atlas-assets/poses/D04-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 坐在靠背椅上；B 站在 A 的斜后方，俯身把前臂搭在椅背上。两个人一坐一站，头部一低一高。",
+        "en": "A sits on a chair with a backrest. B stands just behind and to one side of A, leaning forward with their forearms resting on the backrest. A's head sits lower than B's."
+      },
+      {
+        "label": "机位",
+        "zh": "从椅子的斜侧平视，露出坐者的肩和站者搭在靠背上的前臂。",
+        "en": "Use a level three-quarter view from beside the chair to show the seated person’s shoulder and the forearms resting on the backrest."
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "title": "两人高低错坐，视线相反",
+    "group": "双人",
+    "sub": "高低与呼应",
+    "src": "atlas-assets/poses/D05-full.webp",
+    "thumb": "atlas-assets/poses/D05-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 坐在较低的台阶上，一手撑在身侧，另一肘支在抬起的膝上托腮。B 坐在斜后方更高处，也把一肘搁在膝上托腮，另一手垂在两膝之间。两人各望一边。",
+        "en": "A sits on the lower step, one hand planted beside the hip, the other elbow on a raised knee, cheek resting on that hand. B sits higher, diagonally behind A, also propping their cheek on one hand with an elbow on a knee. Their free hand hangs between their knees. They look in opposite directions."
+      },
+      {
+        "label": "机位",
+        "zh": "从台阶前方略斜的位置取横幅，A 在右前，B 在左后，露出高低两处坐面，不让两人的脸叠在一起。",
+        "en": "Use a landscape view slightly off the front of the steps, with A low in the right foreground and B higher at the back left. Show both seat levels and keep the faces apart."
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "title": "隔桌相倾，指尖未触",
+    "group": "双人",
+    "sub": "伸手与接触",
+    "src": "atlas-assets/poses/D06-full.webp",
+    "thumb": "atlas-assets/poses/D06-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 和 B 隔桌相向而坐，各自微微前倾，伸出一只手。两人的食指将要相碰，中间还留一线空隙。",
+        "en": "A and B sit opposite each other across a table, each leaning in and extending one hand. Their index fingertips stop just short of touching."
+      },
+      {
+        "label": "机位",
+        "zh": "从桌侧平视。把两张侧脸放在画面两边，两根指尖之间留出干净的背景。",
+        "en": "Shoot at eye level from the side of the table. Place the profiles at opposite edges and a clean patch of background between the fingertips."
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "title": "一人向后牵手，另一人回身",
+    "group": "双人",
+    "sub": "伸手与接触",
+    "src": "atlas-assets/poses/D07-full.webp",
+    "thumb": "atlas-assets/poses/D07-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 向前迈步，一只手伸向身后牵住 B 的手。B 顺着牵引转过肩膀和脸，朝向走在前面的 A。",
+        "en": "A steps forward with one arm extended behind them, leading B by the hand. B turns their shoulders and face toward A, following the pull."
+      },
+      {
+        "label": "机位",
+        "zh": "从行进方向的侧面取景，把两人的脸、转动的肩与相牵的手收进画面。",
+        "en": "Frame from the side of the line of travel, keeping the faces, shoulder turn and joined hands visible."
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "title": "举臂让舞伴从臂下旋过",
+    "group": "双人",
+    "sub": "伸手与接触",
+    "src": "atlas-assets/poses/D08-full.webp",
+    "thumb": "atlas-assets/poses/D08-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 举起一只手，指尖和 B 的指尖轻搭。B 从两手形成的拱下转到侧身朝向 A，一脚落地，另一脚留在身后、脚跟抬起，空着的手臂自然放低。",
+        "en": "A raises one hand and lightly touches fingertips with B. B turns under their hands to face A in profile, settling onto one foot with the other heel lifted behind and the free arm lowered."
+      },
+      {
+        "label": "机位",
+        "zh": "用竖幅平视拍两人全身，头顶留出双臂围成的拱，脚下留出承重脚和轻点地面的后脚。",
+        "en": "Frame both figures at eye level in a full-length vertical shot. Include the arch of their arms overhead, the planted supporting foot and the trailing foot touching down lightly."
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "title": "一人后仰，另一人承托肩背",
+    "group": "双人",
+    "sub": "伸手与接触",
+    "src": "atlas-assets/poses/D09-full.webp",
+    "thumb": "atlas-assets/poses/D09-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 双脚踩实，屈膝向后倾，一手轻放自己胸前，另一臂自然下垂。B 在 A 的斜后方分腿屈膝，一条前臂从背后托住 A 的上背，手掌扶住肩外侧，另一手稳住腰侧。两人看向对方。",
+        "en": "A keeps both feet planted, bends their knees and leans back, one hand resting on their own chest and the other arm hanging loose. B stands just behind and to one side in a wide bent-knee stance, a forearm bracing A’s upper back and its hand cupping the outside of the shoulder. B steadies A at the side of the waist with the other hand. They look at each other."
+      },
+      {
+        "label": "机位",
+        "zh": "平视，横幅拍全身。从 A 的斜侧面看过去，把后仰的斜线、肩与腰两处支撑、两人脚底与地面的接触都留在画面内。",
+        "en": "Use a full-length landscape shot at eye level from a three-quarter side view of A. Show the diagonal lean, the two points of support at shoulder and waist, and both people’s grounding through their feet."
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "title": "前人走窄沿，后人跟着迈上",
+    "group": "双人",
+    "sub": "并列与错位",
+    "src": "atlas-assets/poses/D10-full.webp",
+    "thumb": "atlas-assets/poses/D10-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 沿窄沿往前走，一脚踩稳，另一脚向前探出，两臂一高一低地展开。B 在斜后方看着 A，一脚刚踏上同一条窄沿，另一脚还留在地面，向侧面伸臂找平衡。",
+        "en": "A walks along a low, narrow ledge, balancing on one foot and reaching the other forward, arms spread at different heights. A step behind and to the side, B watches A, places one foot on the ledge while the other stays on the ground, and extends an arm for balance."
+      },
+      {
+        "label": "机位",
+        "zh": "从窄沿前方偏侧拍两人全身，让石沿从画面近处斜伸向 B；同时收进四只脚和高低两个落脚面。",
+        "en": "Frame both figures head to toe from just ahead and to one side of the ledge. Let the ledge recede diagonally toward B, keeping all four feet and both ground levels visible."
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "title": "把前臂递过去，让同伴挽起袖口",
+    "group": "双人",
+    "sub": "伸手与接触",
+    "src": "atlas-assets/poses/D11-full.webp",
+    "thumb": "atlas-assets/poses/D11-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 侧身面向 B，把一条前臂斜向下递过去，手腕自然垂着，另一手留在口袋里。B 低头，用一手捏起袖口上沿，另一手顺着下沿往上翻；A 看着 B。",
+        "en": "A turns toward B and offers one forearm at a downward angle, wrist loose, with the other hand in a pocket. B looks down, pinches the upper fold of the cuff with one hand and turns the lower edge up with the other. A watches B."
+      },
+      {
+        "label": "机位",
+        "zh": "从两人侧前方竖拍。A 在左，B 在右，两张侧脸之间留一小道空隙；下方收进整段前臂、挽袖的两只手和垂下的指尖。",
+        "en": "Frame the pair vertically from just in front and to the side. Place A on the left and B on the right with a narrow gap between their profiles. Leave room below for A’s forearm, both of B’s working hands and A’s relaxed fingertips."
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "title": "把脸靠在同伴肩上打盹",
+    "group": "双人",
+    "sub": "伸手与接触",
+    "src": "atlas-assets/poses/D12-full.webp",
+    "thumb": "atlas-assets/poses/D12-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 与 B 并肩坐着。A 闭眼，把头偏向 B，让头侧轻轻靠住 B 的肩头。B 仍坐直看向另一侧，不必耸肩去迎合。",
+        "en": "Sit A and B side by side. A closes their eyes and tilts toward B until the side of their head settles on B’s shoulder. B stays upright and looks the other way without shrugging."
+      },
+      {
+        "label": "机位",
+        "zh": "从 A 这一侧斜拍到胸口，让闭眼的脸略低、另一张侧脸略高，把头和衣肩相接的地方留在中央。",
+        "en": "Shoot a chest-up two-shot at a slight angle from A’s side. Place A’s closed eyes lower than B’s profile and keep the contact between head and shoulder near the center."
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "title": "一人掩嘴低语，一人侧耳听",
+    "group": "双人",
+    "sub": "伸手与接触",
+    "src": "atlas-assets/poses/D13-full.webp",
+    "thumb": "atlas-assets/poses/D13-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 略侧身朝 B 的耳边凑近，一只手拢在自己嘴旁。B 抱着手臂，将近侧耳朵偏向 A，眼睛也斜看过去。",
+        "en": "A leans toward B’s ear, raising one cupped hand beside their own mouth. B folds their arms, tilts the nearer ear toward A, and glances sideways at the speaker."
+      },
+      {
+        "label": "机位",
+        "zh": "从两人前方偏 B 一侧取半身近景；A 的嘴、遮在嘴旁的手与 B 的近侧耳朵依次排开，不盖住 B 的眼睛。",
+        "en": "Frame a tight two-shot from slightly toward B. Line up A’s mouth, the shielding hand, and B’s nearer ear without hiding B’s eyes."
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "title": "隔着高低两处坐下，俯身与托腮的人对望",
+    "group": "双人",
+    "sub": "高低与呼应",
+    "src": "atlas-assets/poses/D14-full.webp",
+    "thumb": "atlas-assets/poses/D14-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 坐在高处，一脚踩回坐面，另一腿垂下；一手撑在身侧，另一条前臂搭在抬起的膝上，稍稍俯身看 B。B 坐在较低处，一肘搭着身旁的边沿托住下巴，抬眼看 A，另一手松搁在屈起的腿上。",
+        "en": "A sits higher with one foot planted on the seat-level surface and the other leg hanging down. Bracing one hand at the side and resting the opposite forearm on the raised knee, A leans toward B. B sits lower, props an elbow on an edge to support the chin, and looks up at A with the free hand resting on a bent leg."
+      },
+      {
+        "label": "机位",
+        "zh": "从船的一侧斜向下横拍。高处的 A 在左上，船里的 B 在右下，水面隔开两个人；把 A 脚下的木台、沿边垂下的靴子和 B 肘下的船舷一起收进画面。",
+        "en": "Shoot a horizontal view from the boat side at a slight downward angle. Put A high on the left and B lower on the right, with water separating their silhouettes. Keep the dock under A’s planted foot, the hanging boot and the gunwale supporting B’s elbow in frame."
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "title": "蹲着捏起裙边，抬眼问对方",
+    "group": "双人",
+    "sub": "高低与呼应",
+    "src": "atlas-assets/poses/D15-full.webp",
+    "thumb": "atlas-assets/poses/D15-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 蹲在 B 的裙边旁，一只手搭在自己的膝上，另一只手捏起一小折裙摆，抬脸看 B。B 站在原地，双手轻叠在身前，低头与 A 对视。",
+        "en": "A squats beside B, rests one hand on their own knee, and pinches up a small fold of B’s hem with the other. A looks up. B stays standing, hands loosely folded in front, and looks down to meet A’s gaze."
+      },
+      {
+        "label": "机位",
+        "zh": "从两人侧前方取竖幅全身；让低处的脸、捏裙摆的手和高处的脸形成三角，脚和裙边都不裁掉。",
+        "en": "Use a vertical full-body view from slightly in front of the pair. Place the lower face, the hand at the hem, and the higher face at three corners of a triangle; include both sets of feet."
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "title": "两人各执布角，后撤半步把布展开",
+    "group": "双人",
+    "sub": "伸手与接触",
+    "src": "atlas-assets/poses/D16-full.webp",
+    "thumb": "atlas-assets/poses/D16-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 和 B 面对面，各握住布的一端，两手分开、一高一低。A 向后错开一步，B 稍向前探身；布面在两人之间展开，中间自然下垂。",
+        "en": "A and B face one another, each holding one end of the cloth with hands apart at different heights. A steps back while B leans slightly forward. The fabric opens between them and sags in the middle."
+      },
+      {
+        "label": "机位",
+        "zh": "横幅略斜拍两人全身，让他们分别占画面两端；四只手落在布的四角，脚步留在布的下方。",
+        "en": "Use a slightly oblique wide two-shot, one full figure at each end. Show a hand at each of the four corners and keep the figures’ feet visible below the cloth."
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "title": "相反方向仰躺，一人转脸看另一人",
+    "group": "双人",
+    "sub": "并列与错位",
+    "src": "atlas-assets/poses/D17-full.webp",
+    "thumb": "atlas-assets/poses/D17-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 与 B 仰躺，头部并排错开，身体朝相反方向伸展。A 稍稍侧过脸看 B；B 闭眼，两人各自把手松松地叠在身前。",
+        "en": "A and B lie on their backs with their heads offset beside one another and their bodies pointing in opposite directions. A turns slightly to look at B. B keeps their eyes closed; both rest their hands loosely on their own torsos."
+      },
+      {
+        "label": "机位",
+        "zh": "从正上方俯拍半身，一张脸朝正、一张脸倒过来，两人之间留一线空隙。",
+        "en": "Look straight down for a half-length two-shot. One face reads upright and the other upside down; leave a narrow gap between their heads."
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "title": "举笔比量，另一人保持坐姿",
+    "group": "双人",
+    "sub": "并列与错位",
+    "src": "atlas-assets/poses/D18-full.webp",
+    "thumb": "atlas-assets/poses/D18-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 面向 B 坐着，伸直一臂，将铅笔竖在眼前比量，另一只手扶着腿上的画板。B 斜坐，交叠双腿，把手放在膝上，静静回看 A。",
+        "en": "A sits facing B, extends an arm, and holds a pencil vertically at eye level to gauge proportions. Their other hand steadies a drawing board on their lap. B sits at a slight angle with crossed legs and hands resting on one knee, looking back at A."
+      },
+      {
+        "label": "机位",
+        "zh": "从 A 的斜后方越肩拍，近处肩背、笔和远处 B 的脸分成三层；把笔尖放到 B 脸的侧边，别与五官重合。",
+        "en": "Shoot obliquely over A’s shoulder, separating the near shoulder, pencil, and distant sitter into three planes. Frame the pencil to one side of B’s face, clear of the features."
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "title": "躺下来，把头枕在同伴腿上",
+    "group": "双人",
+    "sub": "高低与呼应",
+    "src": "atlas-assets/poses/D19-full.webp",
+    "thumb": "atlas-assets/poses/D19-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 横躺在长椅上，后脑枕在 B 的大腿上，闭着眼，双手松松搭在腹前，膝盖微屈。B 坐着低头朝向 A，一只手轻放在 A 的头发上，另一只手撑在身旁的坐垫上。",
+        "en": "A lies along the bench with the back of the head resting on B’s thighs, eyes closed, hands loose over the stomach and knees slightly bent. B sits looking down toward A, resting one hand lightly on A’s hair and the other on the cushion beside the hip."
+      },
+      {
+        "label": "机位",
+        "zh": "从长椅前方略高处横拍。让坐着的人在画面一侧，躺着的身体沿椅面伸向另一侧；把枕在腿上的后脑、落在头发上的手和两张脸都留在画内。",
+        "en": "Take a horizontal shot from slightly above and in front of the bench. Keep the seated figure at one side and let the reclining body run along the seat toward the other. Include both faces, the head resting on the lap, and the hand on the hair."
+      }
+    ]
+  },
+  {
+    "id": "D20",
+    "title": "一人探出檐下试雨，一人倚着等",
+    "group": "双人",
+    "sub": "并列与错位",
+    "src": "atlas-assets/poses/D20-full.webp",
+    "thumb": "atlas-assets/poses/D20-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 在前面站住，从髋部俯身，一条手臂伸出去，掌心朝上接雨，另一臂松松垂在身侧。B 在后方侧倚门框，一脚承重，另一腿轻轻交到前面；一手插袋，一手扶着收拢的伞，伞尖点地，转脸朝 A。",
+        "en": "A stops in front, bends forward at the hips and extends one hand palm up into the rain, letting the other arm hang by the side. B leans against the doorway a little farther back, with weight on one foot and the other leg lightly crossed in front. One hand is in a pocket and the other holds a closed umbrella with its tip resting on the ground; B faces A."
+      },
+      {
+        "label": "机位",
+        "zh": "从檐外侧面横拍全身，让 A 伸出的手单独落在亮雨幕前，B 留在门口暖光里。两人之间留出半个人身的空当，画面向下收到鞋底和伞尖。",
+        "en": "Take a horizontal, full-length view from the side, just outside the awning. Isolate A’s outstretched hand against the brighter rain and leave B in the warm doorway. Keep a gap between the figures and include their shoes and the tip of the umbrella."
+      }
+    ]
+  },
+  {
+    "id": "D21",
+    "title": "一人蹲在高处，伸手接同伴上台阶",
+    "group": "双人",
+    "sub": "高低与呼应",
+    "src": "atlas-assets/poses/D21-full.webp",
+    "thumb": "atlas-assets/poses/D21-thumb.webp",
+    "parts": [
+      {
+        "label": "动作",
+        "zh": "A 蹲在高处，双脚踩稳，一手撑着自己的大腿，另一手向下握住 B 的手。B 一脚踩上中间一级，后脚还在低处，空着的手掌按住上方石面，抬脸看 A。",
+        "en": "A squats on the upper level with both feet planted, one hand braced on their own thigh and the other reaching down to clasp B’s hand. B steps one foot onto the intermediate ledge, keeps the rear foot below, and presses the free palm to the rock above while looking up at A."
+      },
+      {
+        "label": "机位",
+        "zh": "从侧前方横拍两人全身，让 B 从左下向右上迈，A 留在右上。两只相握的手放在脸之间；低处地面、中间踏脚的石阶和 A 蹲着的高台都收进画面。",
+        "en": "Take a horizontal full-body two-shot from slightly in front and to the side. B steps up from the lower left toward A at the upper right. Frame the clasped hands between their faces and keep the lower ground, intermediate foothold and upper ledge all visible."
+      }
+    ]
+  }
+]

@@ -1,0 +1,681 @@
+/* Shared image, label and pick affordances across all four reading lenses. */
+html[data-flow] body main .middle #compare.flow-gallery{
+  display:block!important;flex:1 1 auto;min-width:0;min-height:0;overflow-x:hidden;overflow-y:auto;overflow-anchor:none;
+  scrollbar-gutter:stable;scroll-snap-type:none;scroll-padding:10px;position:relative;
+  padding:4px calc(var(--gutter) - 5px) 25px var(--gutter);background:none
+}
+html[data-flow] #flow-view{color:var(--ink);width:100%;max-width:100%;min-width:0;position:relative}
+#flow-view :is(button,summary){font-family:var(--copy)}
+#flow-view button[data-fn],#duo-zoom :is([data-fn],[data-power]),#flow-view .pair-controls button{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;flex-shrink:0;
+  padding:7px 11px;min-height:35px;border:1px solid var(--line);font:550 14px/1.45 var(--copy);
+  color:var(--hint);border-radius:var(--tap);background:var(--quiet);box-shadow:none
+}
+#flow-view :is([data-fn],.pair-controls button):not(:disabled):hover,
+#duo-zoom :is([data-fn],[data-power]):hover{color:var(--primary);background:var(--wash);border-color:var(--edge)}
+#flow-view button[data-fn]:disabled{opacity:.35}
+#flow-view [data-fn][aria-pressed=true],#duo-zoom [data-power][aria-pressed=true]{
+  border-color:transparent;background:var(--wash);color:var(--primary);font-weight:700
+}
+#flow-view .shelves{
+  display:flex;align-items:center;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;min-width:0;
+  scrollbar-width:none;padding:3px 0 4px;margin:0
+}
+#flow-view .shelves [data-topic]{
+  background:transparent;padding:6px 14px;min-height:33px;color:var(--hint);
+  border:0;border-radius:30px;font:500 14px/1.5 var(--copy);white-space:nowrap
+}
+#flow-view .shelves [data-topic][aria-pressed=true]{
+  font-weight:650;background:var(--ink);color:var(--surface)
+}
+#flow-view .shelves [data-topic]:hover:not([aria-pressed=true]){background:var(--ghost);color:var(--ink)}
+#flow-view .shelves [data-topic]:focus-visible{outline-offset:-2px}
+/* Discovery is a deliberate change of edition, not a sort applied to
+   search or categories. The same gesture is reachable at the last row. */
+#flow-view .shelf-head{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 13px
+}
+#flow-view .batch-tools{
+  display:flex;align-items:center;gap:6px;flex:none;color:var(--muted);white-space:nowrap
+}
+#flow-view .batch-start{display:none}
+#flow-view .batch-menu{
+  display:inline-flex;align-items:center;justify-content:center;gap:3px;position:relative;min-height:35px;
+  color:var(--hint);font:14px/1.4 var(--copy);border-radius:var(--tap);padding-inline:5px
+}
+#flow-view .batch-menu select{
+  cursor:pointer;width:100%;height:100%;position:absolute;inset:0;opacity:0
+}
+#flow-view .batch-menu:focus-within{outline:2px solid var(--focus);outline-offset:-2px}
+#flow-view .batch-tools button[data-fn],#flow-view .batch-tail button[data-fn]{
+  gap:5px;padding:6px 11px;min-height:35px;color:var(--primary);font-weight:600;
+  border:0;background:var(--wash);white-space:nowrap
+}
+#flow-view .batch-tools button[data-fn=batch-prev]{color:var(--hint);font-weight:500;background:none;padding-inline:5px 9px;gap:2px}
+#flow-view .batch-tools button[data-fn=batch-prev]:hover,#flow-view .batch-menu:hover{background:var(--ghost)}
+#flow-view :is(.batch-tools,.batch-tail) button[data-fn]:not([data-fn=batch-prev]):hover{color:var(--primary-ink);background:var(--primary)}
+#flow-view .batch-tail{display:flex;align-items:center;justify-content:center;gap:16px;margin:24px auto 4px;max-width:390px}
+#flow-view .batch-tail:before,#flow-view .batch-tail:after{content:"";height:1px;background:var(--hair);flex:1}
+@container workspace (max-width:785px){
+  #flow-view .shelf-head{gap:4px}
+  #flow-view .shelves{gap:3px}
+  #flow-view .shelves [data-topic]{padding-inline:8px}
+  #flow-view .batch-tools{gap:2px}
+  #flow-view .batch-menu{padding-inline:3px}
+  #flow-view .batch-tools button[data-fn]{padding-inline:7px}
+}
+@container workspace (max-width:665px){
+  #flow-view .shelf-head{flex-direction:column;align-items:stretch;margin:0 0 10px;gap:2px}
+  #flow-view .shelf-head .shelves{justify-content:space-between}
+  #flow-view .shelf-head .shelves [data-topic]{padding-inline:clamp(3px,1.8cqi,12px)}
+  #flow-view .batch-start{display:inline;font-size:13px}
+  #flow-view .batch-tools>:first-child{margin-right:auto}
+  #flow-view .batch-menu{font-size:14px}
+}
+#flow-view .flow-card{min-width:0;box-sizing:border-box;position:relative;color:var(--ink);overflow-wrap:anywhere}
+#flow-view .flow-card.located{outline:3px solid var(--primary);outline-offset:2px}
+#flow-view .flow-card .card-media{
+  display:block;position:relative;min-width:0;align-self:auto;background:none;border:0;box-shadow:none;overflow:visible;
+}
+html[data-flow] main #compare #flow-view .flow-card .card-media>.image-open{
+  display:block;position:relative;width:100%;height:auto;max-width:100%;margin:0;min-height:0;
+  overflow:hidden;background:var(--quiet);padding:0;border:0;border-radius:var(--curve);box-shadow:none;line-height:0
+}
+html[data-flow] main #compare #flow-view .flow-card .card-media .image-open img{
+  width:100%;max-width:100%;height:auto;display:block;object-fit:contain;aspect-ratio:auto;
+  border:0;padding:0;margin:0;border-radius:0;max-height:none;box-shadow:none
+}
+html[data-flow] main #compare #flow-view .tile .card-media .image-open img{aspect-ratio:4/3}
+html[data-flow] main #compare #flow-view .tile [data-media^="scene-atlas."] .image-open img{aspect-ratio:3/2}
+html[data-flow] main #compare #flow-view .tile [data-media^="pose-card."] .image-open img{aspect-ratio:1/1}
+html[data-flow] main #compare #flow-view .flow-card .description{cursor:pointer}
+html[data-flow] main #compare #flow-view .flow-card .description:hover{color:var(--primary)}
+html[data-flow] main #compare #flow-view .flow-card .card-media:not([data-media^="scene-"]):not([data-media^="pose-"])>.image-open img{aspect-ratio:4/3}
+/* Mixed discovery rows share one mat. Keep portrait and landscape
+   subjects intact instead of cropping a face or leaving uneven gaps. */
+html[data-flow] main #compare #flow-view .shelf-head+.quick-grid:not(.quick-list):has([data-media^="pose-card."]):has([data-media^="scene-atlas."]) .tile .card-media>.image-open img{aspect-ratio:4/3}
+html[data-flow] main #compare #flow-view .duo-item .card-media .image-open img{max-height:48dvh}
+html[data-flow] main #compare #flow-view :is(.page,.hero-hit) .card-media .image-open img{max-height:66dvh}
+html[data-flow] main #compare #flow-view .duo-item .card-media .image-open:has(.teaching-overlay) img,
+html[data-flow] main #compare #flow-view :is(.page,.hero-hit) .card-media .image-open:has(.teaching-overlay) img{max-height:none}
+html[data-flow] main #compare #flow-view .card-media .image-zoom{
+  display:flex;align-items:center;justify-content:center;padding:7px;width:33px;min-height:33px;height:33px;
+  position:absolute;top:9px;left:9px;right:auto;bottom:auto;z-index:1;border:0;border-radius:50%;
+  background:#fffffff2;color:#25324c;box-shadow:0 2px 10px #091a3821;opacity:0
+}
+html[data-flow] main #compare #flow-view .card-media .image-zoom svg{width:19px;height:19px}
+html[data-flow] main #compare #flow-view .card-media:is(:focus-within,:hover) .image-zoom{opacity:1}
+html[data-flow] main #compare #flow-view .card-media[data-kind="words"] .image-zoom{
+  left:auto;top:auto;right:9px;bottom:9px;
+}
+html[data-flow] main #compare #flow-view .card-body{
+  display:flex;flex-direction:column;grid-row:auto;grid-template-rows:none;
+  min-width:0;gap:13px;padding:0;margin:0;background:transparent;
+  border:0;box-shadow:none;align-items:stretch;justify-content:flex-start
+}
+html[data-flow] main #compare #flow-view button.card-name{
+  background:none;border:0;box-shadow:none;margin:0;padding:0;gap:5px 10px;
+  border-radius:0;display:flex;align-items:baseline;justify-content:space-between;
+  flex-direction:row;width:100%;flex-wrap:wrap;color:var(--ink);text-align:left
+}
+html[data-flow] main #compare #flow-view button.card-name h3{
+  width:auto;flex:1 1 auto;min-width:0;max-width:100%;margin:0;
+  font:700 clamp(21px,2.8cqi,29px)/1.42 var(--title)!important;color:var(--ink);
+  letter-spacing:.012em;text-wrap:pretty;overflow-wrap:anywhere
+}
+html[data-flow] main #compare #flow-view button.card-name .detail-link{
+  padding:0;font:500 13px/1.45 var(--copy);color:var(--primary);margin:0;white-space:nowrap
+}
+html[data-flow] main #compare #flow-view button.card-name:hover h3{color:var(--primary)}
+html[data-flow] main #compare #flow-view .flow-card .description{
+  flex:none;margin:0;padding:0;border:0;background:none;display:block;overflow:visible;
+  color:var(--hint);font:15px/1.8 var(--copy);text-align:left;text-wrap:pretty;white-space:normal
+}
+#flow-view .clothing-cue,#flow-view .card-context{margin:0;color:var(--muted);font:13px/1.6 var(--copy)}
+#flow-view .flow-path{display:flex;gap:8px;align-items:center;color:var(--muted);font:13px/1.6 var(--copy);flex-wrap:wrap}
+#flow-view .flow-path i{opacity:.62;font-style:normal}
+#flow-view .take{display:flex;align-items:center;flex-wrap:wrap;gap:7px 13px;min-width:0}
+html[data-flow] #compare #flow-view .flow-card .take .add{
+  display:inline-flex;position:static;align-items:center;justify-content:center;gap:5px;
+  width:auto;height:auto;min-width:0;max-width:100%;min-height:40px;white-space:normal;flex-shrink:1;
+  padding:8px 16px;border:1px solid transparent;border-radius:var(--tap);margin:0;
+  font:600 14px/1.48 var(--copy);background:var(--primary);color:var(--primary-ink);box-shadow:none
+}
+html[data-flow] #compare #flow-view .flow-card .take .add.checked{background:var(--wash);color:var(--primary);border-color:var(--primary)}
+html[data-flow] #compare #flow-view .flow-card .take .add:not(:disabled):hover{filter:brightness(1.08)}
+html[data-flow] #compare #flow-view .flow-card .take .add:disabled{background:var(--quiet);color:var(--muted);opacity:1;border-color:var(--line)}
+html[data-flow] #compare #flow-view .flow-card .take .compare-choice{
+  position:static;display:inline-flex;align-items:center;gap:6px;min-height:36px;width:auto;height:auto;color:var(--hint);font:500 13px/1.5 var(--copy);
+  background:none;border:0;box-shadow:none;white-space:nowrap;margin:0;padding:4px 1px
+}
+html[data-flow] #compare #flow-view .flow-card .take .compare-choice .compare-check{
+  display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:4px;
+  border:1.3px solid color-mix(in srgb,var(--muted) 71%,transparent);font-size:11px;line-height:1.2
+}
+html[data-flow] #compare #flow-view .flow-card .take .compare-choice:is([aria-pressed=true],:hover){color:var(--primary)}
+html[data-flow] #compare #flow-view .flow-card .take .compare-choice[aria-pressed=true] .compare-check{
+  color:var(--primary-ink);background:var(--primary);border-color:var(--primary)
+}
+#flow-view .take .conflict-cause{
+  padding:6px 9px;border-radius:6px;font:13px/1.5 var(--copy);background:var(--warning-bg);color:var(--warning-ink);order:3;flex-basis:100%
+}
+/* Scan: nothing covers the pictures except a single, clearly tappable pick. */
+#flow-view .quick-grid{
+  display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));
+  width:100%;gap:clamp(17px,2.1cqi,29px) clamp(13px,2cqi,22px);align-items:stretch
+}
+#flow-view .tile{
+  gap:10px;align-content:start;
+  min-width:0;border-radius:var(--curve);min-height:0;isolation:isolate
+}
+html[data-flow] main #compare #flow-view .tile .card-body{
+  flex:1;gap:5px;padding:0 2px;position:static
+}
+html[data-flow] main #compare #flow-view .tile .card-name h3{font-size:17px!important;line-height:1.46}
+html[data-flow] main #compare #flow-view .tile .description{font-size:14px;line-height:1.62;color:var(--hint)}
+#flow-view .tile .tile-tools{
+  margin-top:auto;padding-top:3px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;min-width:0
+}
+#flow-view .tile .tile-tools>[data-fn=read]{
+  padding:4px 0;background:none;border:0;box-shadow:none;color:var(--primary);font-size:13px;gap:5px;min-height:30px
+}
+#flow-view .tile .tile-tools>[data-fn=read]:hover{text-decoration:underline;text-underline-offset:4px}
+#flow-view .tile .tile-tools>[data-fn=read] svg{width:16px;height:16px}
+#flow-view .tile .tile-label{
+  display:block;flex:1 1 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  min-width:0;font:13px/1.5 var(--copy);color:var(--muted)
+}
+#flow-view .tile .take{margin-left:auto;gap:0}
+#flow-view .tile .tile-tools:has(.conflict-cause) .take{display:contents}
+#flow-view .tile .take .compare-choice{margin-left:auto!important;min-height:31px!important}
+#flow-view .tile .take .compare-choice .compare-verb{display:none}
+html[data-flow] #compare #flow-view .tile .take button.add{
+  position:absolute;top:10px;right:10px;z-index:2;display:inline-flex;align-items:center;justify-content:center;
+  height:34px;min-height:34px;width:34px;min-width:34px;font-size:0!important;line-height:0;gap:0;padding:0!important;
+  background:#fffffff2;color:#142440;border:0;border-radius:50%;box-shadow:0 1px 8px #091a382e;
+}
+html[data-flow] #compare #flow-view .tile .take button.add:before{
+  content:"";width:15px;height:15px;background:linear-gradient(currentColor 0 0) center/100% 1.8px no-repeat,linear-gradient(currentColor 0 0) center/1.8px 100% no-repeat
+}
+html[data-flow] #compare #flow-view .tile .take button.add.checked,
+html[data-flow] #compare #flow-view .tile .take button.add:not(:disabled):hover{
+  background:var(--primary);color:var(--primary-ink);border:0;filter:none
+}
+html[data-flow] #compare #flow-view .tile .take button.add.checked:before{
+  width:13px;height:7px;border:solid currentColor;border-width:0 0 2px 2px;background:none;transform:translateY(-2px) rotate(-45deg)
+}
+html[data-flow] #compare #flow-view .tile .take button.add:disabled{color:var(--muted);background:var(--soft);opacity:.94}
+html[data-flow] #compare #flow-view .tile .take button.add:disabled:before{height:2px;background:currentColor}
+html[data-flow] main #compare #flow-view .flow-card:is(.in-pool,:has(.add.checked)) .card-media>.image-open{
+  outline:2px solid var(--primary);outline-offset:1px
+}
+#flow-view .quick-grid.quick-list{grid-template-columns:1fr;gap:22px}
+#flow-view .quick-list .tile{gap:20px;padding-bottom:21px;border-bottom:1px solid var(--hair);align-items:start}
+html[data-flow] #compare #flow-view .quick-list .tile .take button.add{right:calc(61% + 10px)}
+#flow-view .quick-list .reading-notes{font-size:14px;line-height:1.7;margin:9px 0;overflow-wrap:anywhere}
+#flow-view .quick-list .reading-notes dd{margin:0 0 4px}
+#flow-view .quick-list .reading-notes dt{font-size:13px;color:var(--muted);font-weight:650}
+html[data-flow] main #compare #flow-view .small-tiles .tile .card-name h3{font-size:16px!important}
+html[data-flow] main #compare #flow-view .small-tiles .tile .card-name .detail-link{font-size:12px}
+html[data-flow] main #compare #flow-view .small-tiles .tile .tile-label{display:none}
+@container workspace (min-width:1060px){
+  html[data-flow] main #compare #flow-view .tile .description{font-size:15px}
+}
+/* Search clues are evidence, not output text. */
+#flow-view .cue-box{display:flex;align-items:center;gap:12px;justify-content:space-between;background:var(--mist);
+  border-left:3px solid var(--primary);padding:11px 15px;border-radius:0 var(--tap) var(--tap) 0;margin:5px 0 19px}
+#flow-view .cue-box>div{display:grid;gap:4px}
+#flow-view .cue-box p{margin:0;font:14px/1.75 var(--copy);color:var(--hint);text-wrap:pretty}
+#flow-view .cue-box b{color:var(--primary);margin-right:10px;white-space:nowrap}
+#flow-view .cue-box [data-fn=pair]{color:var(--primary);background:var(--surface);border:1px solid var(--line)}
+#flow-view .cue-box p button{display:inline-flex;align-items:center;margin-left:7px;padding:3px 6px;border:0;background:none;color:var(--primary);font-weight:600}
+#flow-view .cue-box p button:hover{text-decoration:underline}
+#flow-view .search-facets{margin:4px 0 13px}
+#flow-view .single-hit,#flow-view .reading,#flow-view .bench-pair{
+  display:grid;gap:20px;grid-template-columns:minmax(0,1fr);margin-top:9px
+}
+#flow-view .hero-hit,#flow-view .page{
+  display:grid;grid-template-columns:minmax(0,1.45fr) minmax(238px,1fr);gap:clamp(16px,2.6cqi,42px);
+  align-items:start;min-width:0
+}
+#flow-view .page-plate{min-width:0}
+html[data-flow] main #compare #flow-view :is(.hero-hit,.page) .card-body{
+  justify-content:center;align-items:flex-start;gap:15px;align-self:center;padding:3px 0
+}
+html[data-flow] main #compare #flow-view :is(.hero-hit,.page) .description{font-size:16px;color:var(--ink)}
+#flow-view :is(.pick-note,.quoted){width:100%;min-width:0}
+#flow-view :is(.pick-note,.quoted) h4{display:flex;align-items:center;gap:10px;color:var(--muted);font:600 13px/1.5 var(--copy);margin:0 0 5px}
+#flow-view :is(.pick-note,.quoted) p{font:15px/1.7 var(--copy);color:var(--hint);margin:0;overflow-wrap:anywhere}
+#flow-view .quoted{padding:12px 14px;border-radius:var(--tap);background:var(--mist);border:1px solid var(--hair)}
+#flow-view .quoted h4{color:var(--primary)}
+#flow-view .quote-head,#flow-view .quote-head [role=group],#flow-view .quote-row{display:flex;align-items:center;gap:5px}
+#flow-view .quote-head{justify-content:space-between;margin-bottom:3px}
+#flow-view .quote-head h4{margin:0}
+#flow-view .quoted .quote-head [data-locale]{justify-content:center;font:550 13px/1.45 var(--copy);min-height:29px;border-radius:6px;background:none;padding:4px 7px;color:var(--muted)}
+#flow-view .quoted .quote-head [aria-pressed=true]{color:var(--primary);background:var(--wash)}
+#flow-view .quote-row{align-items:flex-start;gap:4px 10px;flex-wrap:wrap}
+#flow-view .quote-row + .quote-row{border-top:1px solid var(--hair);padding-top:9px;margin-top:9px}
+#flow-view .quote-row p{flex:1 1 135px;min-width:0;padding-block:3px;user-select:text}
+#flow-view .quote-row b{font:600 13px/1.6 var(--copy);color:var(--muted);padding-top:5px}
+#flow-view .quoted .quote-row [data-fn=copy-line]{font-size:13px;gap:4px;padding:4px 6px;margin-left:auto;align-self:center;min-height:31px}
+#flow-view .quoted .quote-row [data-fn=copy-line] svg{width:15px;height:15px}
+#flow-view .quote-row span:empty{display:none}
+#flow-view .quote-row span{font-size:13px;color:var(--primary);align-self:center}
+#flow-view .hit-links{display:flex;align-items:center;gap:5px 18px;flex-wrap:wrap;width:100%}
+#flow-view .hit-links [data-fn]{flex:0 1 auto;overflow-wrap:anywhere}
+#flow-view .quoted p{color:var(--ink)}
+#flow-view :is(.page,.hero-hit) [data-fn]{justify-content:flex-start;white-space:normal;text-align:left;padding:5px 0;background:none;border:0;color:var(--primary);min-height:30px}
+#flow-view :is(.page,.hero-hit) [data-fn]:hover{text-decoration:underline;text-underline-offset:4px}
+#flow-view .neighbors{margin:4px 0 0;padding-top:18px;border-top:1px solid var(--hair)}
+#flow-view .neighbors h3{font:700 16px/1.6 var(--title);color:var(--ink);margin:0 0 14px}
+#flow-view .neighbors>div{display:grid;gap:clamp(9px,2cqi,22px);grid-template-columns:repeat(3,minmax(0,1fr))}
+#flow-view .neighbors [data-fn=pair]{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;min-width:0;text-align:left;align-content:start;
+  background:none;box-shadow:none;padding:0 0 9px;border:0;border-radius:var(--curve);overflow-wrap:anywhere
+}
+#flow-view .neighbors [data-fn=pair] img{grid-column:1/-1;display:block;width:100%;height:auto;object-fit:contain;border-radius:var(--curve)}
+#flow-view .neighbors [data-fn=pair] span{font-size:15px;font-weight:600;color:var(--ink);padding-left:3px}
+#flow-view .neighbors [data-fn=pair] svg{margin-right:5px;color:var(--primary)}
+#flow-view .neighbors [data-fn=pair]:hover{background:var(--wash)}
+#flow-view .line-heading,#flow-view .pair-head,#flow-view .show-bar{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap}
+#flow-view .line-heading{padding-block:0 3px}
+#flow-view .line-heading>.flow-path{color:var(--hint);font-size:14px}
+#flow-view .frame-nav,#flow-view .pair-controls,#flow-view .pair-status,#flow-view .switch-slot{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#flow-view .frame-nav>span{font:14px/1.3 var(--copy);color:var(--muted);min-width:60px;text-align:center;font-variant-numeric:tabular-nums}
+#flow-view .frame-nav>span b{color:var(--ink);font-size:15px}
+#flow-view .frame-nav button,#flow-view .show-bar button,#flow-view .pair-controls [data-fn=swap]{padding:7px 9px;background:transparent}
+#flow-view .frame-nav button:is([data-fn=prev],[data-fn=next]){padding:7px}
+#flow-view .flow-strip{
+  display:flex;align-items:center;gap:7px;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:8px 0;
+  min-width:0;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-inline:4px
+}
+#flow-view .flow-strip [data-frame]{
+  border-radius:calc(var(--tap) + 1px);padding:2px;border:2px solid transparent;display:block;
+  overflow:hidden;flex:none;background:transparent;color:var(--ink);scroll-snap-align:start;
+}
+#flow-view .flow-strip [data-frame] img{
+  display:block;max-height:100px;width:auto;max-width:185px;height:clamp(50px,8.1cqi,89px);
+  object-fit:contain;border-radius:max(2px,calc(var(--tap) - 2px))
+}
+#flow-view .flow-strip [data-frame][data-peer]{background:var(--quiet);border-color:var(--edge)}
+#flow-view .flow-strip [data-frame]:hover{border-color:var(--muted)}
+#flow-view .flow-strip [data-frame][aria-pressed=true]{background:var(--surface);border-color:var(--primary)}
+/* A pair is kept side by side; the full frame is always visible before zoom. */
+#flow-view .bench-pair{gap:16px}
+#flow-view .pair-head{margin-bottom:2px}
+#flow-view .pair-status{gap:7px 10px;flex:1}
+#flow-view .pair-status strong{color:var(--ink);font:700 16px/1.5 var(--title);white-space:nowrap}
+#flow-view .pair-status span,#flow-view .switch-slot span{color:var(--muted);font:13px/1.5 var(--copy)}
+#flow-view .pair-status [data-fn=marked]{border:0;background:none;padding:4px;color:var(--primary)}
+#flow-view .pair-controls [data-fn=zoom]{color:var(--primary);background:var(--wash);border:1px solid transparent}
+#flow-view .duo-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2cqi,25px)}
+#flow-view .duo-images{row-gap:10px}
+#flow-view .duo-images .duo-item{display:grid;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr);grid-row:span 5;row-gap:10px;align-items:start}
+html[data-flow] main #compare #flow-view .duo-item .card-body{display:grid;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr);grid-row:span 4;row-gap:9px}
+#flow-view .duo-meaning{display:grid;align-content:start;gap:6px;min-width:0}
+html[data-flow] main #compare #flow-view .duo-item button.card-name h3{font-size:20px!important}
+#flow-view .duo-item .take{margin-top:auto;padding-top:5px}
+#flow-view .duo-help{font:14px/1.7 var(--copy);color:var(--hint);margin:0}
+#flow-view .which{display:flex;gap:13px;align-items:baseline;background:var(--mist);padding:14px 17px;border-radius:var(--curve);font:15px/1.8 var(--copy)}
+#flow-view .which b{color:var(--primary);white-space:nowrap}
+#flow-view .which p{margin:0;color:var(--ink)}
+#flow-view .switch-slot{margin:4px 0 -15px}
+#flow-view .switch-slot [data-fn=slot]{min-height:33px;padding:6px 12px;background:none;border:1px solid transparent;color:var(--muted)}
+#flow-view .switch-slot [data-fn=slot][aria-pressed=true]{background:var(--wash);color:var(--primary)}
+#flow-view .switch-slot span{margin-left:5px}
+/* The normalized point follows either image instead of its padded container. */
+html[data-flow] #duo-zoom[open]{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:14px;box-sizing:border-box;
+  padding:17px 21px;border:1px solid var(--edge);border-radius:calc(var(--curve) + 3px);margin:auto;
+  width:min(97vw,2050px);max-width:100vw;max-height:97dvh;background:var(--surface);color:var(--ink);box-shadow:var(--shade)
+}
+#duo-zoom::backdrop{background:#0a1425b8;backdrop-filter:blur(5px)}
+#duo-zoom .loupe-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+#duo-title{margin:0;color:var(--ink);font:700 18px/1.45 var(--title)}
+#duo-zoom .loupe-bar>[data-fn]{justify-self:end;padding:7px;background:none;border:0}
+#duo-zoom .loupe-powers{display:flex;gap:6px}
+#duo-zoom .loupe-powers button{min-width:57px;font-size:15px}
+#duo-zoom .loupe-pair{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+#duo-zoom figure{display:grid;justify-items:center;gap:10px;min-width:0;margin:0}
+#duo-zoom .loupe-crop{
+  position:relative;display:block;line-height:0;width:fit-content;max-width:100%;overflow:hidden;
+  border:0;padding:0;background:transparent;cursor:zoom-in;border-radius:var(--tap);touch-action:none;box-shadow:none
+}
+#duo-zoom .loupe-crop img{
+  display:block;width:auto;height:auto;max-width:100%;max-height:calc(94dvh - 185px);
+  pointer-events:none;transform-origin:var(--px) var(--py);transform:scale(var(--scale))
+}
+#duo-zoom:not([data-zoom="1"]) .loupe-crop{cursor:crosshair}
+#duo-zoom:not([data-zoom="1"]) .loupe-crop:after{
+  position:absolute;content:'';border-radius:50%;border:1px solid #fff;box-shadow:0 0 0 1px #0c112e99;
+  width:28px;height:28px;transform:translate(-50%,-50%);left:var(--px);top:var(--py);pointer-events:none
+}
+#duo-zoom figcaption{font:700 17px/1.4 var(--title);text-align:center}
+#duo-zoom p{color:var(--muted);font-size:14px;margin:0;text-align:center}
+/* Immersive is a temporary lens, not a separate route, theme or gallery. */
+html[data-flow][data-viewing=play][data-style] body>header,
+html[data-flow][data-viewing=play] :is(.m-nav,.m-action,.m-rail-nav,.m-settings,.m-categories),
+html[data-flow][data-viewing=play] main>:is(#library-pane,#pool-pane,.pane-divider),
+html[data-flow][data-viewing=play][data-style] main>.middle>:is(.panel-heading,#comparison-tray){display:none!important}
+html[data-flow][data-style][data-viewing=play] body main:has(.pane-divider),
+html[data-flow][data-style][data-viewing=play] body main:has(.pane-divider)>.middle,
+html[data-flow][data-style][data-viewing=play] body main>.middle #compare.flow-gallery,
+html[data-flow][data-style][data-viewing=play] #flow-view{
+  display:flex!important;flex-direction:column;flex:1 1 0;align-items:stretch;overflow:hidden;min-width:0;min-height:0;
+  width:100%;height:100%;background:transparent;border:0;border-radius:0;box-shadow:none;
+  margin:0;padding:0;gap:0;scrollbar-gutter:auto;backdrop-filter:none
+}
+html[data-flow][data-style][data-viewing=play] body main:has(.pane-divider){background:var(--sheet)}
+html[data-flow][data-style=glass][data-viewing=play] body main:has(.pane-divider){background:var(--sheet)}
+#flow-view .immersive{
+  flex:1;display:grid;grid-template: auto minmax(0,1fr) auto / minmax(0,1fr);gap:12px;
+  min-width:0;min-height:0;width:100%;max-width:2150px;margin:0 auto;padding:14px clamp(16px,4vw,75px) 6px;
+}
+#flow-view .show-bar{justify-content:flex-start;gap:12px}
+#flow-view .show-bar .frame-nav{margin-left:auto}
+#flow-view .show-bar [data-fn=tone]{border:0}
+#flow-view .show-bar [data-fn=run]{background:var(--wash);border-color:transparent;color:var(--primary);margin-right:5px}
+#flow-view .full-frame{
+  display:grid;min-height:0;grid-template-rows:minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);
+  gap:12px;max-width:100%;width:100%
+}
+html[data-flow] main #compare #flow-view .full-frame .card-media{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;min-height:0;
+}
+html[data-flow] main #compare #flow-view .full-frame .card-media>.image-open{
+  height:auto;width:auto;max-height:100%;min-height:0;min-width:0;max-width:100%;display:flex;
+  flex:1 1 0;align-items:center;justify-content:center;outline:none;background:none
+}
+html[data-flow] main #compare #flow-view .full-frame .card-media>.image-open img{
+  width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain;border-radius:var(--curve)
+}
+html[data-flow] main #compare #flow-view .full-frame .card-media .image-zoom{display:none}
+html[data-flow] main #compare #flow-view .full-frame .card-media>.teaching-strip{max-width:100%;flex:none}
+html[data-flow] main #compare #flow-view .full-frame .card-body{
+  flex-direction:row;align-items:center;justify-content:space-between;gap:24px;
+  width:100%;max-width:1400px;margin:auto;min-width:0;max-height:23dvh;overflow:auto;padding:3px 5px
+}
+#flow-view .full-frame .frame-copy{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+html[data-flow] main #compare #flow-view .full-frame .frame-copy .card-name{width:auto;gap:12px}
+html[data-flow] main #compare #flow-view .full-frame .frame-copy h3{font-size:21px!important}
+#flow-view .full-frame .take{flex:0 0 auto;justify-content:flex-end;max-width:42%;align-self:center}
+#flow-view .immersive .flow-strip{margin:0 auto;padding:5px 0;border-top:1px solid var(--hair)}
+#flow-view .immersive .flow-strip [data-frame] img{height:clamp(38px,7.2dvh,82px)}
+html[data-flow][data-style=editorial] #flow-view .shelves [data-topic]{border-radius:1px;padding-block:4px}
+html[data-flow][data-style=editorial] #flow-view .shelves [data-topic][aria-pressed=true]{background:var(--seal);color:var(--surface)}
+html[data-flow][data-style=editorial] main #compare #flow-view .tile .card-name h3{font-size:19px!important}
+html[data-flow][data-style=editorial] #flow-view .shelf-head{border-bottom:1px solid var(--line);padding-bottom:10px}
+html[data-flow][data-style=glass] #flow-view .shelves [data-topic]{background:var(--quiet)}
+html[data-flow][data-style=glass] #flow-view .shelves [data-topic][aria-pressed=true]{background:var(--primary);color:var(--primary-ink)}
+html[data-flow][data-style=glass] main #compare #flow-view .tile{gap:12px;background:var(--quiet);box-shadow:inset 0 0 0 1px var(--halo),0 5px 13px #1842730b}
+html[data-flow][data-style=glass] main #compare #flow-view .tile .card-body{padding:0 12px 8px}
+html[data-flow][data-style=glass] main #compare #flow-view .quick-list .tile{padding-bottom:0}
+html[data-flow][data-style=glass] main #compare #flow-view .quick-list .tile .card-body{padding:12px}
+@container workspace (max-width:720px){
+  #flow-view .hero-hit,#flow-view .page{grid-template-columns:minmax(0,1fr)}
+  html[data-flow] main #compare #flow-view :is(.hero-hit,.page) .card-body{gap:10px}
+  #flow-view .neighbors h3{font-size:15px}
+  #flow-view .quick-grid .tile-tools{gap:6px}
+  #flow-view .pair-head{gap:10px}
+  #flow-view .pair-controls button{padding:7px 9px}
+  html[data-flow] main #compare #flow-view .duo-item .take .add{font-size:14px;padding-inline:9px}
+  #flow-view .which{font-size:14px}
+}
+@media (prefers-reduced-motion:no-preference){
+  #flow-view :is(.shelves button,.tile .add,.card-name,.compare-choice,.image-zoom),
+  #categories button, #discover,.view-tabs button{transition:background-color .15s,color .15s,opacity .15s,box-shadow .15s}
+  #flow-view .tile .image-open img{transition:filter .2s}
+  #flow-view .tile .image-open:hover img{filter:saturate(1.045)}
+}
+#flow-view .chapter-row{grid-column:1/-1;display:flex;align-items:center;gap:9px;min-width:0;padding:12px 0 0;margin:4px 0 -7px;border-top:1px solid var(--hair)}
+#flow-view .chapter-row:first-child{min-height:32px;border-top:0;margin-top:0;padding-top:0}
+#flow-view .chapter-row h3{margin:0;min-width:0;font:680 16px/1.55 var(--title);color:var(--ink);overflow-wrap:anywhere}
+#flow-view .chapter-row small{font:13px/1.55 var(--copy);color:var(--muted);white-space:nowrap}
+#flow-view .jump-to{display:flex;align-items:center;gap:6px;font:13px/1.5 var(--copy);color:var(--muted);margin-left:auto;white-space:nowrap}
+#flow-view .jump-to select{min-height:32px;max-width:186px;border:1px solid var(--line);border-radius:var(--tap);background:var(--surface);color:var(--ink);padding:5px 7px;font:13px var(--copy);text-overflow:ellipsis}
+#flow-view .jump-to svg{display:none}
+#flow-view .quick-grid .tile{display:grid;grid-row:span 2;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr);row-gap:10px;align-items:start}
+html[data-flow] main #compare #flow-view .quick-grid .tile .card-body{align-self:stretch}
+#flow-view .quick-grid.quick-list .tile{grid-row:span 1;grid-template-rows:auto;grid-template-columns:39% minmax(0,1fr)}
+html[data-flow][data-style] main #compare #flow-view .tile.for-who .take button.add{
+  width:max-content;min-width:48px;min-height:34px;height:auto;max-width:calc(100% - 17px);
+  padding:6px 11px!important;border-radius:17px;overflow-wrap:anywhere
+}
+html[data-flow] main #compare #flow-view .tile.for-who .take button.add:before{
+  content:'＋ ' attr(data-recipient);background:none;width:auto;height:auto;border:0;transform:none;
+  font:650 14px/1.5 var(--copy)
+}
+html[data-flow] main #compare #flow-view .tile.for-who .take button.add.checked:before{content:'✓ ' attr(data-recipient)}
+html[data-flow] main #compare #flow-view .tile.for-who .take button.add:disabled:before{content:'− ' attr(data-recipient)}
+html[data-flow] main #compare #flow-view .tile.for-what .take button.add{
+  position:static;width:100%;height:auto;flex-basis:100%;padding:6px 8px!important;
+  font:600 13px/1.45 var(--copy)!important;background:var(--wash);color:var(--primary);border-radius:var(--tap);box-shadow:none
+}
+html[data-flow] main #compare #flow-view .tile.for-what .take button.add:before{content:none}
+html[data-flow] main #compare #flow-view .tile.for-what .take{display:contents}
+@container workspace (max-width:520px){
+  #flow-view .jump-to{font-size:0;gap:0}
+  #flow-view .jump-to select{max-width:140px}
+  #flow-view .chapter-row{gap:5px}
+  #flow-view .chapter-row h3{font-size:15px}
+  #flow-view .quoted .quote-row [data-fn=copy-line],#flow-view .quoted .quote-head [data-locale]{min-height:35px}
+  #flow-view .hit-links{gap:18px}
+}
+#flow-view .scope-miss{margin:3px 0 13px;background:var(--quiet);padding:10px 14px;border-radius:var(--tap);font:14px/1.6 var(--copy);color:var(--hint)}
+#flow-view .setting-results{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:4px 0 14px;padding:10px 13px;border:1px solid var(--hair);border-radius:var(--curve);background:var(--quiet)}
+#flow-view .setting-results h2{margin:0;font:600 14px/1.6 var(--copy);color:var(--muted)}
+#flow-view .setting-results>div{display:flex;gap:5px 9px;flex-wrap:wrap}
+#flow-view .setting-results [data-setting]{border:0;background:transparent;min-height:31px;border-radius:var(--tap);padding:4px 6px;font:14px/1.5 var(--copy);color:var(--primary)}
+#flow-view .setting-results [data-setting]:hover{background:var(--wash)}
+#flow-view .result-facets{padding:3px 0 10px;margin:0 0 5px;border-color:var(--hair);background:transparent}
+#flow-view .flow-card .teaching-strip{border-radius:0 0 var(--curve) var(--curve)}
+#flow-view .flow-card .card-media{background:transparent!important}
+html[data-flow] main #compare #flow-view .page [data-media^="scene-atlas."] .image-open img{aspect-ratio:auto 3/2}
+html[data-flow] main #compare #flow-view .page [data-media^="pose-card."] .image-open img{aspect-ratio:auto 1/1}
+html[data-flow] #flow-view .page .image-open,html[data-flow] #flow-view .full-frame .image-open{touch-action:pan-y pinch-zoom}
+
+/* This strip and the comparison tray take their own space. A card's
+   actions stay accessible even at the very end of a long gallery. */
+html[data-flow] #flow-way{
+  flex:none;display:flex;align-items:center;gap:clamp(8px,1.5cqi,16px);min-height:46px;
+  padding:3px var(--gutter);border-top:1px solid var(--hair);background:var(--sheet);
+  color:var(--muted);font:13px/1.5 var(--copy);font-variant-numeric:tabular-nums
+}
+#flow-way .way-slot{max-width:36%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#flow-way .way-slot:empty{display:none}
+#flow-way .jump-to{display:flex;align-items:center;gap:8px}
+#flow-way .jump-to svg{display:none}
+#flow-way .jump-to select{
+  min-height:32px;min-width:0;max-width:185px;text-overflow:ellipsis;cursor:pointer;
+  margin:0;padding:4px;border-radius:var(--tap);border:1px solid transparent;
+  color:var(--ink);background:var(--surface);font:14px/1.5 var(--copy)
+}
+#flow-way .jump-to select:is(:hover,:focus-visible){border-color:var(--edge);outline-offset:-2px}
+html[data-flow] #flow-way input[type=range]{
+  flex:1;min-width:40px;height:32px;padding:0;margin:0;cursor:pointer;border:0;box-shadow:none;
+  appearance:none;background:linear-gradient(to right,var(--primary) var(--position,0%),var(--edge) var(--position,0%)) center / 100% 3px no-repeat;
+  accent-color:var(--primary);border-radius:3px
+}
+#flow-way input::-webkit-slider-thumb{
+  appearance:none;border-radius:50%;background:var(--primary);width:14px;height:14px;
+  box-shadow:0 0 0 2px var(--surface)
+}
+#flow-way input:is(:hover,:focus-visible)::-webkit-slider-thumb{box-shadow:0 0 0 5px color-mix(in srgb,var(--primary) 13%,transparent)}
+#flow-way .percent{min-width:38px;text-align:right}
+html[data-flow] #flow-way .lift{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:36px;
+  background:var(--wash);color:var(--primary);border:0;border-radius:var(--tap);box-shadow:none;
+  padding:6px 12px 6px 10px;font:600 14px/1.4 var(--copy);white-space:nowrap
+}
+html[data-flow] #flow-way .lift:disabled{color:var(--muted)!important;background:transparent!important;opacity:.8}
+html[data-flow] #flow-way .lift:hover:not(:disabled){color:var(--primary-ink);background:var(--primary)}
+@container workspace (max-width:490px){
+  #flow-way .jump-to{font-size:0;gap:0}
+  #flow-way .jump-to select{width:100%}
+  html[data-flow] #flow-way .lift{padding-inline:7px}
+}
+
+html[data-flow] #image-viewer .image-stage{position:relative}
+html[data-flow] #image-viewer[data-from-list] [data-image-paging],
+html[data-flow] #image-viewer .image-stage:not([data-zoom="1"])>.near-turns{display:none!important}
+html[data-flow] #image-viewer .list-turns{
+  display:inline-flex;gap:3px;align-items:center;font:14px/1.4 var(--copy);color:var(--hint);
+  white-space:nowrap;font-variant-numeric:tabular-nums
+}
+html[data-flow] #image-viewer .list-turns span{min-width:48px;text-align:center}
+html[data-flow] #image-viewer .list-turns button{
+  display:grid;place-items:center;width:38px;min-height:38px;border:0;border-radius:var(--tap);color:var(--ink);
+  padding:5px;background:transparent
+}
+html[data-flow] #image-viewer .list-turns button:disabled{opacity:.32;background:none!important;color:var(--ink)!important}
+html[data-flow] #image-viewer .list-turns button:hover:not(:disabled){color:var(--primary);background:var(--wash)}
+/* Adjacent, not at opposite ends of the monitor. Keep the art clear at
+   rest; an ordinary click outside the two buttons remains a zoom request. */
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) .near-turns{
+  display:none;align-items:center;justify-content:center;position:absolute;z-index:4;left:50%;
+  transform:translateX(-50%);isolation:isolate;border-radius:28px;background:rgba(19,24,33,.78);
+  color:white;box-shadow:0 2px 14px #0003,0 0 0 1px #fff4;backdrop-filter:blur(12px);
+  opacity:0;pointer-events:none
+}
+/* The top edge is stable when portraits and landscapes alternate in read.
+   The two full-window views instead have a stable lower edge. */
+html[data-flow] #flow-view .page .near-turns,html[data-flow] #term-detail .near-turns{top:11px}
+html[data-flow] #image-viewer .image-stage .near-turns,
+html[data-flow] #flow-view .full-frame .near-turns{bottom:11px}
+html[data-flow] #flow-view .full-frame .card-media:has(.teaching-strip) .near-turns{bottom:56px}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) .near-turns:before{
+  content:"";position:absolute;left:50%;height:18px;width:1px;background:#fff4
+}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) .near-turns button[data-turn]{
+  display:grid;place-items:center;width:49px;height:44px;min-width:0;min-height:0;
+  padding:0;border:0;box-shadow:none;background:transparent;color:white;border-radius:24px 0 0 24px
+}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) .near-turns button[data-turn="1"]{border-radius:0 24px 24px 0}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) .near-turns button:disabled{opacity:.38;color:white!important;background:none!important}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) .near-turns button[data-turn]:is(:hover,:focus-visible):not(:disabled){background:#fff3;color:white}
+@media (any-hover:hover) and (any-pointer:fine){
+  html[data-flow] :is(#flow-view,#image-viewer,#term-detail) .near-turns{display:flex}
+  html[data-flow] :is(#flow-view,#image-viewer,#term-detail) :is(.image-open:hover+.near-turns:not(.resting),.near-turns:hover,.near-turns:has(:focus-visible),.image-stage:hover>.near-turns:not(.resting)){
+    opacity:1;pointer-events:auto
+  }
+  html[data-flow] #image-viewer .image-stage[data-zoom="1"]:has(.near-turns:not([hidden])){cursor:grab}
+  html[data-flow] main #compare #flow-view .card-media:has(.near-turns.resting)>.image-zoom:not(:focus-visible){opacity:0;pointer-events:none}
+  html[data-flow] #image-viewer .image-stage[data-zoom="1"]:active{cursor:grabbing}
+}
+@media (prefers-reduced-motion:no-preference){
+  html[data-flow] :is(#flow-view,#image-viewer,#term-detail) .near-turns{transition:opacity .14s}
+}
+/* Clip only the image and its geometry to the moving surface. */
+html[data-flow] #image-viewer .image-stage[data-zoom="1"]{overflow:clip}
+/* A touch ends on its original target. While the thumbnail is replaceable,
+   let the stable frame own that touch; restore image interaction on load. */
+@media (any-pointer:coarse){
+  html[data-flow] #image-viewer:has(.viewer-status:not([hidden])) .image-stage[data-zoom="1"] .image-frame>img{pointer-events:none}
+}
+html[data-flow] #term-detail .card-media:has(.near-turns) .image-open{touch-action:pan-y pinch-zoom}
+html[data-flow] #term-detail .neighbor-title:has(.image-zoom) strong{flex:1;min-width:0;overflow-wrap:anywhere}
+html[data-flow] #term-detail .card-media .neighbor-title button.image-zoom{
+  position:static;flex:none;color:var(--hint);box-shadow:none;border-radius:var(--tap)
+}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) [data-pulling]{
+  cursor:grabbing;user-select:none;-webkit-user-select:none
+}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) [data-pulling]>:is(.near-turns,.image-zoom){
+  opacity:0!important;pointer-events:none!important;transition:none!important
+}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) [data-sliding]{
+  overflow:clip;cursor:grabbing!important
+}
+html[data-flow] :is(#flow-view,#image-viewer,#term-detail) [data-sliding]>:is(img,.teaching-overlay){
+  transform:translate3d(var(--pull-x),0,0);transition:none
+}
+html[data-flow] .pull-peek{
+  position:absolute;inset:0;z-index:2;pointer-events:none;display:block;
+  background:var(--soft) center/cover no-repeat;
+  transform:translate3d(calc(var(--pull-x) + var(--from)),0,0)
+}
+html[data-flow] .pull-peek:after{
+  content:"";position:absolute;inset:0;border-inline:3px solid var(--surface);
+  box-shadow:inset 0 0 20px #11162b35
+}
+/* A plain inline signal, never a floating label on the art. The image
+   viewer already has its own sticky heading. Keep every toolbar's footprint. */
+html[data-flow] .pull-peek[data-ready]:after{border-inline-color:var(--primary)}
+html[data-flow] :is(#flow-view .line-heading,#flow-view .show-bar,.middle .view-tabs,#term-detail .detail-identity){position:relative}
+html[data-flow] :is(.middle,#image-viewer,#term-detail) .pull-tip{
+  position:absolute;z-index:2;transform:translate(-50%,-50%);pointer-events:none;user-select:none;
+  display:flex;align-items:center;gap:7px;white-space:nowrap;margin:0;
+  color:var(--hint);font:600 14px/1.35 var(--copy)
+}
+html[data-flow] :is(.middle,#image-viewer,#term-detail) .pull-tip>span{color:inherit;font:inherit;margin:0}
+html[data-flow] #image-viewer .image-heading>:has(>.pull-tip){position:relative}
+html[data-flow] #image-viewer .image-heading>span>.pull-tip{left:50%;top:50%}
+html[data-flow] #image-viewer .image-heading>:has(>.pull-tip)>:not(.pull-tip),
+html[data-flow] .pull-tip[data-swap]+:not(.frame-nav,[data-lens]),
+html[data-flow] .pull-tip[data-swap]+.frame-nav>:not([data-fn=run]),
+html[data-flow] .pull-tip[data-swap]+[data-lens]>*{opacity:0!important;pointer-events:none!important;transition:none!important}
+/* Offscreen pager: the active reading tab keeps its shape and its neighbors. */
+html[data-flow] :is(.middle,#flow-view) .view-tabs .pull-tip[data-compact]{font-size:13px;gap:3px}
+html[data-flow] .pull-tip[data-compact] svg{width:15px;height:15px}
+html[data-flow] .pull-tip[data-dir="-1"] .pull-arrow{transform:scaleX(-1);transform-origin:center}
+html[data-flow] .pull-tip:not([data-state=ready]) .pull-check,
+html[data-flow] .pull-tip[data-state=ready] .pull-arrow,
+html[data-flow] .pull-tip[data-state=stop] svg{display:none}
+html[data-flow] .pull-tip .pull-track,
+html[data-flow] :is(.middle,#image-viewer,#term-detail) .pull-tip[data-state=ready]{color:var(--primary)}
+html[data-flow] .pull-tip[data-state=ready] .pull-track{fill:currentColor}
+html[data-flow] .pull-tip .pull-check{color:var(--primary-ink)}
+#flow-view .frame-nav{position:relative}
+#flow-view .frame-nav .wheel-cue{display:none}
+@media (any-hover:hover) and (any-pointer:fine){
+  @container workspace (min-width:620px){
+    html[data-flow]:not(.mobile-ui):not([data-wheel-used]) #flow-view .frame-nav .wheel-cue{
+      position:absolute;right:calc(100% + 12px);display:flex;align-items:center;gap:5px;
+      color:var(--hint);font:13px/1.5 var(--copy);white-space:nowrap;opacity:0;pointer-events:none
+    }
+    html[data-flow]:not(.mobile-ui):not([data-wheel-used]) #flow-view:has(.image-open:hover,.near-turns:hover):not(:has(.near-turns.resting,[data-pulling])) .frame-nav .wheel-cue{opacity:1}
+    #flow-view:has([data-pulling]) .frame-nav .wheel-cue{transition:none}
+  }
+}
+@media (prefers-reduced-motion:no-preference){
+  html[data-flow] :is(#flow-view,#image-viewer,#term-detail) [data-pulling=return] [data-sliding]>:is(.pull-peek,img,.teaching-overlay){
+    transition:transform .17s cubic-bezier(.2,.72,.3,1)
+  }
+  #flow-view .wheel-cue{transition:opacity .12s}
+  #flow-view .flow-strip [data-frame]{transition:border-color .16s,background-color .16s}
+}
+@media (prefers-reduced-motion:reduce){
+  html[data-flow] :is(#flow-view,#image-viewer,#term-detail) [data-sliding]>:is(img,.teaching-overlay){transform:none}
+  html[data-flow] .pull-peek{display:none}
+}
+
+/* A landscape and a portrait should have the same controls in the same
+   place. Fit the artwork inside the mat, not the controls to the artwork. */
+html[data-flow] #image-viewer .image-heading{
+  position:sticky;top:0;z-index:5;padding-block:8px
+}
+html[data-flow] #image-viewer .image-heading .image-close{
+  display:grid;place-items:center;min-height:40px;height:40px;padding:0;line-height:1
+}
+html[data-flow] #image-viewer .viewer-lesson:empty{display:none}
+html[data-flow]:not(.mobile-ui) #image-viewer[data-from-list]{
+  width:min(96vw,max(760px,calc((96dvh - 61px) * 1.5 + 2px)))
+}
+html[data-flow]:not(.mobile-ui) #image-viewer[data-from-list] .image-stage[data-zoom="1"]{
+  display:flex;align-items:center;height:var(--viewer-height)
+}
+html[data-flow]:not(.mobile-ui) #image-viewer[data-from-list] .image-stage[data-zoom="1"] .image-frame{
+  width:min(100%,calc(var(--viewer-height) * var(--image-ratio)));flex:none
+}
+
+/* Keep the native slider available; only paint the moving dot during a scroll. */
+html[data-flow] #flow-way input[type=range].tracking{
+  background:radial-gradient(circle,var(--primary) 0 6.5px,var(--surface) 7.5px 8.5px,transparent 9px)
+    var(--position) center / 18px 18px no-repeat,
+    linear-gradient(to right,var(--primary) var(--position),var(--edge) var(--position)) center / 100% 3px no-repeat
+}
+#flow-way input.tracking::-webkit-slider-thumb{opacity:0}
+#flow-way input.tracking::-moz-range-thumb{opacity:0}
+#compare.coasting .tile .image-open img,
+#compare.coasting .tile .image-zoom{transition:none!important;filter:none!important}
+html[data-flow] main #compare.coasting #flow-view .tile .card-media:hover:not(:focus-within) .image-zoom{opacity:0}

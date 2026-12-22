@@ -1,0 +1,329 @@
+/* Compact controls sit above the gallery. Keep native history, drawer and keyboard. */
+html[data-flow].mobile-ui :is(#discover,#ai-note,#night-toggle,#appearance-menu,#draft-menu,#library-pane .mobile-study){display:none!important}
+html[data-flow].mobile-ui body>header{background:var(--sheet);box-shadow:none;border:0}
+html[data-flow].mobile-ui body>header .brand{margin-right:auto;min-width:0;gap:6px}
+html[data-flow].mobile-ui body>header .brand b{font-size:21px;white-space:nowrap}
+html[data-flow].mobile-ui body>header .brand .brand-mark{width:27px;height:27px}
+html[data-flow].mobile-ui .brand span{display:none}
+html[data-flow].mobile-ui body>header #toggle-pool span{color:inherit}
+html[data-flow].mobile-ui body>header :is(.m-pick,#toggle-pool,#mobile-action){min-height:37px;padding-inline:10px;border-radius:var(--tap);box-shadow:none}
+html[data-flow].mobile-ui #library-pane{background:var(--sheet);padding-top:3px;z-index:5}
+html[data-flow].mobile-ui #library-pane .search-field>svg{height:19px;width:19px}
+html[data-flow].mobile-ui #library-pane #term-search{background:var(--quiet);height:43px;border-radius:var(--curve);border-color:var(--hair)}
+html[data-flow].mobile-ui #library-pane #word-examples{min-width:100%;width:max-content;max-width:calc(100vw - 2 * var(--mx));padding:8px;max-height:50dvh;overflow:auto}
+html[data-flow].mobile-ui #library-pane #word-examples button{min-height:42px}
+html[data-flow].mobile-ui #library-pane #word-examples svg{position:static;transform:none;stroke:currentColor}
+html[data-flow].mobile-ui #library-pane .search-box .atlas-entry{border:0;border-radius:var(--tap);background:var(--wash);min-height:43px}
+html[data-flow].mobile-ui #library-pane .m-target #people:not(:empty){padding:8px 0 0;max-height:21dvh}
+html[data-flow].mobile-ui .m-settings #surfaces button{display:grid;min-height:0;gap:6px;padding:5px;align-items:center;color:var(--ink)}
+html[data-flow].mobile-ui .m-settings #surfaces i{width:100%;height:54px}
+html[data-flow].mobile-ui .m-settings #help span{display:inline}
+html[data-flow].mobile-ui .m-settings :is(#study-again,#new-working-draft,#help){display:flex;align-items:center;justify-content:flex-start;gap:8px}
+html[data-flow].mobile-ui .m-settings :is(#study-again,#new-working-draft,#help):after{margin-left:auto}
+html[data-flow].mobile-ui .m-settings .appearance-pop{display:flex;flex-direction:column;gap:14px}
+html[data-flow].mobile-ui .middle{background:var(--sheet)}
+html[data-flow].mobile-ui body main>.middle>.panel-heading{
+  display:flex;min-height:0;flex-direction:column;justify-content:normal;align-items:stretch;flex-wrap:nowrap;
+  gap:0;padding:5px var(--mr) 7px var(--mx);margin:0;border:0;background:none
+}
+html[data-flow].mobile-ui .middle>.panel-heading .lens-bar{width:100%;max-width:none;padding:0;margin:0}
+html[data-flow].mobile-ui .middle .panel-heading .view-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;padding:2px;gap:2px}
+html[data-flow].mobile-ui main>.middle .panel-heading .view-tabs button[data-lens]{padding:5px 2px;min-height:35px;font:600 14px/1.35 var(--copy);gap:5px}
+html[data-flow].mobile-ui .middle .panel-heading .compare-actions{display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;width:100%;max-width:none;margin:0;padding:0;gap:5px}
+html[data-flow].mobile-ui main>.middle:has(.flow-gallery) .compare-actions :is(.m-compare-title,.m-compare-modes,.m-rail-nav,.atlas-entry,.layout-menu){display:none!important}
+html[data-flow].mobile-ui .middle:has(.flow-gallery) .compare-actions :is(.m-context,#clear-comparison,#return-place,#flow-guides:not(:empty)){margin-top:5px}
+html[data-flow].mobile-ui .middle .compare-actions .group-actions{max-width:100%;flex-wrap:wrap}
+html[data-flow].mobile-ui .middle .compare-actions :is(.m-context,#return-place,#clear-comparison){padding:5px 8px;min-height:34px;font-size:13px}
+html[data-flow].mobile-ui #flow-guides :is(.image-mode-buttons,button){font-size:13px}
+html[data-flow].mobile-ui main>.middle #compare.flow-gallery{
+  padding:2px var(--mr) max(15px,env(safe-area-inset-bottom)) var(--mx);
+  scrollbar-gutter:auto;overscroll-behavior:contain;scroll-padding-top:4px;touch-action:pan-y pan-x pinch-zoom
+}
+html[data-flow].mobile-ui #flow-view .shelf-head{margin:0 0 9px;gap:4px}
+html[data-flow].mobile-ui #flow-view .shelves{margin:0;padding:3px 0;gap:4px}
+html[data-flow].mobile-ui #flow-view :is(.batch-tools,.batch-tail) button[data-fn],
+html[data-flow].mobile-ui #flow-view .batch-menu{min-height:38px}
+html[data-flow].mobile-ui #flow-view .batch-tools{gap:6px}
+html[data-flow].mobile-ui #flow-view .batch-tail{margin:18px auto 8px}
+html[data-flow].mobile-ui #flow-view .batch-tail [data-fn]{min-height:44px;padding-inline:18px}
+@media (max-width:720px){
+  html[data-flow].mobile-ui #flow-view .shelf-head{flex-direction:column;align-items:stretch;gap:0}
+  html[data-flow].mobile-ui #flow-view .shelf-head .shelves{justify-content:space-between}
+  html[data-flow].mobile-ui #flow-view .batch-start{display:inline;font-size:13px}
+  html[data-flow].mobile-ui #flow-view .batch-tools>:first-child{margin-right:auto}
+}
+@media (min-width:721px) and (max-width:840px){
+  html[data-flow].mobile-ui #flow-view .shelf-head .shelves [data-topic]{padding-inline:8px}
+}
+html[data-flow].mobile-ui #flow-view .shelves [data-topic]{font-size:14px;min-height:34px;padding:7px 12px}
+html[data-flow].mobile-ui #flow-view .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 11px}
+html[data-flow].mobile-ui[data-density=large] #flow-view .quick-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+html[data-flow].mobile-ui main #compare #flow-view .flow-card .card-media .image-zoom{display:none}
+html[data-flow].mobile-ui #flow-view .quick-grid .tile{gap:8px}
+html[data-flow].mobile-ui main #compare #flow-view .tile .card-body{gap:3px;padding-inline:1px}
+html[data-flow].mobile-ui main #compare #flow-view .tile .card-name h3{font-size:16px!important}
+html[data-flow].mobile-ui main #compare #flow-view .tile .description{font-size:14px;line-height:1.6}
+html[data-flow].mobile-ui main #compare #flow-view .tile .tile-tools{padding:0;gap:6px}
+html[data-flow].mobile-ui main #compare #flow-view .tile .tile-tools>[data-fn=read]{min-height:36px;font-size:14px}
+html[data-flow].mobile-ui main #compare #flow-view .tile .tile-tools>[data-fn=read] svg{width:16px;height:16px}
+html[data-flow].mobile-ui main #compare #flow-view .tile .tile-tools .tile-label{margin-left:auto;flex:0 1 auto}
+html[data-flow].mobile-ui main #compare #flow-view .tile .take button.add{top:7px;right:7px;min-width:36px;min-height:36px;width:36px;height:36px}
+html[data-flow].mobile-ui main #compare #flow-view .flow-card .take .compare-choice{display:none}
+html[data-flow].mobile-ui.m-picking:not([data-viewing=play]) main #compare #flow-view .flow-card .take .add,
+html[data-flow].mobile-ui.m-picking:not([data-viewing=play]) main #compare #flow-view .flow-card .take .conflict-cause{display:none}
+html[data-flow].mobile-ui.m-picking:not([data-viewing=play]) main #compare #flow-view .flow-card .take .compare-choice{
+  display:inline-flex;justify-content:center;padding:7px 10px;border:1px solid var(--edge);border-radius:var(--tap);
+  color:var(--hint);min-height:37px!important;background:var(--surface);font-size:14px;
+}
+html[data-flow].mobile-ui.m-picking:not([data-viewing=play]) main #compare #flow-view .tile .take .compare-choice{
+  position:absolute;top:6px;right:6px;border:0;box-shadow:0 1px 12px #1021481e;border-radius:50%;
+  width:38px;height:38px;min-width:38px;padding:0;gap:0
+}
+html[data-flow].mobile-ui.m-picking main #compare #flow-view .tile .take .compare-choice>span:not(.compare-check){display:none}
+html[data-flow].mobile-ui.m-picking main #compare #flow-view .tile .take .compare-choice .compare-check{width:21px;height:21px;font-size:14px}
+html[data-flow].mobile-ui.m-picking main #compare #flow-view .tile:has(.compare-choice[aria-pressed=true]) .image-open{outline:2px solid var(--primary);outline-offset:1px}
+html[data-flow].mobile-ui[data-style=glass] main #compare #flow-view .tile .card-body{padding:0 8px 4px}
+html[data-flow].mobile-ui #flow-view :is(.single-hit,.reading,.bench-pair){gap:14px;margin-top:5px}
+html[data-flow].mobile-ui #flow-view .flow-path{font-size:13px;gap:6px}
+html[data-flow].mobile-ui #flow-view .frame-nav{gap:5px}
+html[data-flow].mobile-ui #flow-view .frame-nav>span{font-size:13px;min-width:48px}
+html[data-flow].mobile-ui #flow-view .frame-nav button{min-height:37px;padding:7px}
+html[data-flow].mobile-ui #flow-view .line-heading{gap:6px;flex-wrap:nowrap}
+html[data-flow].mobile-ui #flow-view .line-heading .frame-nav{margin-left:auto;flex-shrink:0}
+html[data-flow].mobile-ui #flow-view .cue-box{padding:9px 12px;gap:8px;margin:6px 0 12px}
+html[data-flow].mobile-ui #flow-view .cue-box p{font-size:14px;line-height:1.65}
+html[data-flow].mobile-ui #flow-view .cue-box [data-fn=pair]{padding:7px 9px;font-size:14px}
+html[data-flow].mobile-ui #flow-view .cue-box [data-fn=pair] svg{display:none}
+html[data-flow].mobile-ui #flow-view .neighbors>div{gap:9px}
+html[data-flow].mobile-ui #flow-view .neighbors [data-fn=pair] span{font-size:14px;padding:0}
+html[data-flow].mobile-ui #flow-view .neighbors [data-fn=pair] svg{display:none}
+html[data-flow].mobile-ui #flow-view .neighbors [data-fn=pair]{grid-template-columns:1fr;gap:6px}
+html[data-flow].mobile-ui main #compare #flow-view .flow-card:not(.tile) .take .add{min-height:42px;font-size:14px;padding:9px 13px}
+html[data-flow].mobile-ui main #compare #flow-view .flow-card .take button:is(.add,.compare-choice)::after{content:none!important}
+html[data-flow].mobile-ui main #compare #flow-view .flow-card .card-name{min-height:0;padding:3px 0;align-items:baseline;gap:3px 6px}
+html[data-flow].mobile-ui main #compare #flow-view .flow-card .take button.compare-choice{right:auto;top:auto}
+html[data-flow].mobile-ui main #compare #flow-view .tile .take:has(:only-child){margin:0}
+html[data-flow].mobile-ui:not(.m-picking) #flow-view .tile .tile-label{margin-left:auto;flex:1 1 auto;text-align:right}
+html[data-flow].mobile-ui:not(.m-picking) #flow-view .tile .take:not(:has(.conflict-cause)){display:contents}
+html[data-flow].mobile-ui[data-viewing=compare] #flow-view .pair-head{gap:7px 12px}
+html[data-flow].mobile-ui[data-viewing=compare] #flow-view .pair-controls{margin-left:auto}
+html[data-flow].mobile-ui:not(.m-picking) main #compare #flow-view .tile .take .conflict-cause{font-size:12px}
+html[data-flow].mobile-ui main #compare #flow-view :is(.hero-hit,.page,.full-frame) .teaching-strip{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+html[data-flow].mobile-ui main #compare #flow-view .tile .teaching-strip:not(:has([aria-pressed=true])){display:none}
+html[data-flow].mobile-ui #flow-view .pair-status{gap:7px}
+html[data-flow].mobile-ui #flow-view .pair-status strong{font-size:15px}
+html[data-flow].mobile-ui #flow-view .pair-controls{gap:5px}
+html[data-flow].mobile-ui #flow-view .pair-controls button{padding:7px 9px;min-height:37px;font-size:14px}
+html[data-flow].mobile-ui #flow-view .duo-item{gap:9px}
+html[data-flow].mobile-ui main #compare #flow-view .duo-item .card-body{gap:7px}
+html[data-flow].mobile-ui main #compare #flow-view .duo-item button.card-name h3{font-size:17px!important}
+html[data-flow].mobile-ui main #compare #flow-view .duo-item .description{font-size:14px;line-height:1.65}
+html[data-flow].mobile-ui #flow-view .duo-item .flow-path{gap:4px;font-size:12px}
+html[data-flow].mobile-ui main #compare #flow-view .duo-item .take .add{font-size:14px;padding:8px 6px;width:100%}
+html[data-flow].mobile-ui #flow-view .which{gap:8px;padding:10px 12px}
+html[data-flow].mobile-ui #flow-view .switch-slot{margin:0 0 -12px;gap:6px}
+html[data-flow].mobile-ui #flow-view .switch-slot span{margin:0}
+html[data-flow].mobile-ui #flow-view .switch-slot button{padding:7px 10px;min-height:37px}
+html[data-flow].mobile-ui #flow-view .flow-strip [data-frame] img{height:53px;max-width:110px}
+html[data-flow].mobile-ui #pool-pane .export #copy{display:flex}
+html[data-flow].mobile-ui #pool-pane #save-state{font-size:12px}
+html[data-flow].mobile-ui #pool-pane .entity-entry{padding:5px 12px 8px}
+html[data-flow].mobile-ui #duo-zoom[open]{padding:12px;width:98vw;max-height:97dvh;gap:10px}
+html[data-flow].mobile-ui #duo-zoom .loupe-bar{grid-template-columns:auto 1fr auto;gap:8px}
+html[data-flow].mobile-ui #duo-title{font-size:16px}
+html[data-flow].mobile-ui #duo-zoom .loupe-powers{justify-content:center;gap:4px}
+html[data-flow].mobile-ui #duo-zoom .loupe-powers button{min-width:41px;padding-inline:8px}
+html[data-flow].mobile-ui #duo-zoom .loupe-pair{gap:9px}
+html[data-flow].mobile-ui #duo-zoom figure{gap:5px}
+html[data-flow].mobile-ui #duo-zoom .loupe-crop img{max-height:calc(92dvh - 151px)}
+html[data-flow].mobile-ui #duo-zoom figcaption{font-size:15px}
+html[data-flow].mobile-ui #duo-zoom p{font-size:13px}
+html[data-flow].mobile-ui #flow-view .immersive{padding:calc(8px + env(safe-area-inset-top)) var(--mr) calc(6px + env(safe-area-inset-bottom)) var(--mx);gap:10px}
+html[data-flow].mobile-ui #flow-view .immersive .show-bar{gap:5px}
+html[data-flow].mobile-ui #flow-view .immersive .show-bar .flow-path{display:none}
+html[data-flow].mobile-ui #flow-view .immersive .show-bar button{padding:7px;min-height:37px;gap:4px}
+html[data-flow].mobile-ui #flow-view .immersive .show-bar .frame-nav{gap:4px}
+html[data-flow].mobile-ui #flow-view .immersive .show-bar button[data-fn=run]{margin-right:1px}
+html[data-flow].mobile-ui #flow-view .immersive .show-bar [data-fn=run] svg{display:none}
+html[data-flow].mobile-ui #flow-view .immersive .full-frame{gap:7px}
+html[data-flow].mobile-ui main #compare #flow-view .full-frame .card-body{flex-wrap:wrap;justify-content:flex-start;gap:10px;padding:2px;max-height:31dvh}
+html[data-flow].mobile-ui main #compare #flow-view .full-frame .frame-copy .card-name h3{font-size:19px!important}
+html[data-flow].mobile-ui #flow-view .immersive .full-frame .take{max-width:100%}
+@media (orientation:portrait){
+  html[data-flow].mobile-ui #duo-zoom .loupe-pair{grid-template-columns:minmax(0,1fr)}
+  html[data-flow].mobile-ui #duo-zoom .loupe-crop img{max-height:calc(45dvh - 88px)}
+}
+@media (min-width:620px){
+  html[data-flow].mobile-ui #flow-view .quick-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:19px 14px}
+  html[data-flow].mobile-ui[data-density=large] #flow-view .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html[data-flow].mobile-ui body main>.middle>.panel-heading{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px}
+  html[data-flow].mobile-ui main .middle>.panel-heading .lens-bar{width:352px;flex-shrink:0}
+  html[data-flow].mobile-ui .middle .panel-heading .compare-actions{width:auto;flex:1 0 auto;justify-content:flex-end}
+  html[data-flow].mobile-ui .middle:has(.flow-gallery) .compare-actions :is(.m-context,#clear-comparison,#return-place,#flow-guides:not(:empty)){margin:0}
+}
+@media (min-width:950px){
+  html[data-flow].mobile-ui #flow-view .quick-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  html[data-flow].mobile-ui[data-density=large] #flow-view .quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:410px){
+  html[data-flow].mobile-ui body>header :is(#toggle-pool,.m-pick,#mobile-action){padding-inline:7px;font-size:13px}
+  html[data-flow].mobile-ui body>header:has(#mobile-action:not([hidden])) .m-pick svg{display:none}
+  html[data-flow].mobile-ui main #compare #flow-view .tile button.card-name .detail-link{font-size:12px}
+}
+@media (max-width:359px){
+  html[data-flow].mobile-ui body>header:has(#mobile-action:not([hidden])) .brand .brand-mark,
+  html[data-flow].mobile-ui body>header:has(#mobile-action:not([hidden])) .brand:before,
+  html[data-flow].mobile-ui #flow-view .immersive .show-bar [data-fn=return] svg,
+  html[data-flow].mobile-ui main .middle .view-tabs button .flow-icon,
+  html[data-flow].mobile-ui #flow-view .pair-controls button:not([data-fn=swap]) svg{display:none}
+  html[data-flow].mobile-ui body>header :is(#toggle-pool,.m-pick,#mobile-action){padding-inline:5px}
+}
+@media (max-height:550px) and (orientation:landscape){
+  /* Reserve room for both names, including when the browser bars are open. */
+  html[data-flow].mobile-ui main #compare.flow-gallery:has(.bench-pair){container:pair-space / size}
+  html[data-flow].mobile-ui #flow-view .bench-pair{gap:8px}
+  html[data-flow].mobile-ui main #compare #flow-view .duo-item .card-media .image-open:not(:has(.teaching-overlay)) img{
+    max-height:clamp(92px,calc(100cqh - 104px),48dvh)
+  }
+  html[data-flow].mobile-ui body>header{min-height:42px}
+  html[data-flow].mobile-ui body main>.middle>.panel-heading{padding-block:0 4px}
+  html[data-flow].mobile-ui #library-pane{padding-block:1px 4px}
+  html[data-flow].mobile-ui #library-pane :is(#term-search,.atlas-entry){min-height:36px;height:36px}
+  html[data-flow].mobile-ui #flow-view .shelf-head{margin-bottom:5px}
+  html[data-flow].mobile-ui #flow-view .shelves{padding-block:1px 3px}
+  html[data-flow] #flow-view .immersive{padding-block:4px;gap:6px}
+  html[data-flow] #flow-view .immersive .flow-strip{display:none}
+  html[data-flow] #flow-view .immersive .full-frame{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+  html[data-flow] main #compare #flow-view .immersive .full-frame .card-body{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;max-height:100%;overflow:auto}
+  html[data-flow] #flow-view .immersive .full-frame .take{align-self:flex-start}
+}
+html[data-flow].mobile-ui[data-density=tiles] main #compare #flow-view .quick-grid .tile .tile-label{display:none}
+html[data-flow].mobile-ui main #compare #flow-view .hero-hit .card-body{gap:10px}
+html[data-flow].mobile-ui main #compare #flow-view .hero-hit .hit-links{order:2}
+html[data-flow].mobile-ui main #compare #flow-view .hero-hit .pick-note{order:3}
+html[data-flow].mobile-ui main #compare #flow-view .hero-hit .description{font-size:15px;line-height:1.65}
+html[data-flow].mobile-ui #flow-view .hero-hit{gap:12px}
+html[data-flow].mobile-ui main #compare #flow-view .hero-hit .take .add{min-width:158px}
+html[data-flow].mobile-ui main #compare #flow-view .hero-hit .take{width:100%}
+html[data-flow].mobile-ui main #compare #flow-view .hero-hit .hit-links{gap:6px 16px}
+html[data-flow].mobile-ui #flow-view .duo-images{row-gap:9px}
+html[data-flow].mobile-ui #flow-view .duo-images .duo-item{row-gap:9px}
+@media (max-width:599px){
+  html[data-flow].mobile-ui #flow-view .shelves [data-topic]{font-size:13px;padding-inline:10px}
+  html[data-flow].mobile-ui #flow-view .shelves{gap:2px}
+}
+html[data-flow].mobile-ui main #compare #flow-view .duo-images .duo-item .take .compare-choice{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;position:static;width:100%;
+  min-height:35px;color:var(--muted)
+}
+html[data-flow].mobile-ui #flow-view .duo-item .take{gap:2px}
+html[data-flow].mobile-ui.m-comparing #flow-view .duo-item .take [aria-pressed=true].compare-choice{color:var(--primary)}
+html[data-flow].mobile-ui #flow-view .duo-item .take .compare-verb{display:inline}
+html[data-flow].mobile-ui #flow-view .duo-item .take .compare-check{display:inline-flex}
+html[data-flow].mobile-ui #flow-view .setting-results{padding:7px 9px;gap:4px}
+html[data-flow].mobile-ui #flow-view .setting-results [data-setting]{min-height:36px;padding-inline:4px}
+@media (max-width:540px){
+  html[data-flow].mobile-ui #flow-view .shelves{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:none;margin-inline:0;padding-inline:0;gap:2px}
+  html[data-flow].mobile-ui #flow-view .shelves [data-topic]{font-size:clamp(13px,3.65vw,15px);padding-inline:2px;width:100%;min-width:0}
+}
+@media (min-width:690px) and (max-height:520px) and (orientation:landscape){
+  html[data-flow].mobile-ui:not([data-viewing=play]):not(.m-comparing) main.narrow-panes:has(.flow-gallery):not(:has(#people:not(:empty),#search-scope:not([hidden]),#return-place:not([hidden]),#flow-guides:not(:empty),.m-context:not([hidden]))){
+    grid-template: auto minmax(0,1fr)/48% 52%;
+  }
+  html[data-flow].mobile-ui:not([data-viewing=play]):not(.m-comparing) main.narrow-panes:has(.flow-gallery):not(:has(#people:not(:empty),#search-scope:not([hidden]),#return-place:not([hidden]),#flow-guides:not(:empty),.m-context:not([hidden])))>.middle{
+    display:contents;
+  }
+  html[data-flow].mobile-ui:not([data-viewing=play]):not(.m-comparing) main.narrow-panes:has(.flow-gallery):not(:has(#people:not(:empty),#search-scope:not([hidden]),#return-place:not([hidden]),#flow-guides:not(:empty),.m-context:not([hidden]))) .middle>.panel-heading{
+    grid-area:1/2;align-self:stretch;padding:1px var(--mr) 4px 0;flex-wrap:nowrap;gap:0;background:var(--sheet);
+  }
+  html[data-flow].mobile-ui main .middle>.panel-heading .lens-bar{max-width:100%}
+  html[data-flow].mobile-ui main .middle #compare.flow-gallery{grid-area:2/1/3/-1;background:var(--sheet)}
+}
+/* The first view should include both the face and the feet. Account for
+   the space the controls actually occupy, not just the screen height. */
+@media (orientation:portrait) and (max-width:720px){
+  html[data-flow].mobile-ui main #compare.flow-gallery:has(.shelf-head+.reading){container:read-plate / size}
+  html[data-flow].mobile-ui main #compare #flow-view .shelf-head+.reading .page .card-media .image-open img{
+    max-height:max(200px,calc(100cqh - 142px))
+  }
+}
+/* A mixed edition can bring up the person/material chooser. In a short
+   landscape window keep the image and paging controls in the same view. */
+@media (orientation:landscape) and (min-width:620px) and (max-height:520px){
+  html[data-flow].mobile-ui[data-discover=true] main:has(.shelf-head) #library-pane:has(#people:not(:empty)){
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:12px
+  }
+  html[data-flow].mobile-ui[data-discover=true] main:has(.shelf-head) #library-pane .m-target #people:not(:empty){padding:0}
+  html[data-flow].mobile-ui[data-discover=true] main:has(.shelf-head):has(#people:not(:empty)) .middle>.panel-heading .lens-bar{flex:1}
+  html[data-flow].mobile-ui[data-discover=true] main #compare.flow-gallery:has(.shelf-head+.reading){container:read-plate / size}
+  html[data-flow].mobile-ui #flow-view .shelf-head+.reading{
+    grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:8px 16px;align-items:start
+  }
+  html[data-flow].mobile-ui #flow-view .shelf-head+.reading .page{display:contents}
+  html[data-flow].mobile-ui #flow-view .shelf-head+.reading .line-heading{grid-column:2;grid-row:1}
+  html[data-flow].mobile-ui #flow-view .shelf-head+.reading .page-plate{grid-column:1;grid-row:1/3;position:sticky;top:3px}
+  html[data-flow].mobile-ui main #compare #flow-view .shelf-head+.reading .page .card-body{grid-column:2;grid-row:2}
+  html[data-flow].mobile-ui #flow-view .shelf-head+.reading .flow-strip{grid-column:1/-1}
+  html[data-flow].mobile-ui main #compare #flow-view .shelf-head+.reading .page .card-media .image-open img{
+    max-height:max(130px,calc(100cqh - 40px))
+  }
+}
+html[data-flow].mobile-ui #flow-view .line-heading .flow-path{min-width:0;display:block;overflow-wrap:anywhere}
+html[data-flow].mobile-ui #flow-view .line-heading .flow-path i{margin:0 5px}
+@media (orientation:landscape) and (min-width:620px) and (max-width:720px) and (max-height:520px){
+  html[data-flow].mobile-ui #flow-view .shelf-head{flex-direction:row;align-items:center}
+  html[data-flow].mobile-ui #flow-view .shelf-head .shelves{gap:2px}
+  html[data-flow].mobile-ui #flow-view .shelf-head .shelves [data-topic]{padding-inline:5px}
+  html[data-flow].mobile-ui #flow-view .batch-tools{gap:2px}
+  html[data-flow].mobile-ui #flow-view .batch-start{display:none}
+}
+
+@media (orientation:portrait) and (max-width:640px){
+  html[data-flow].mobile-ui #flow-view .immersive .full-frame{grid-template-rows:minmax(0,auto) auto;align-content:center;gap:18px}
+  html[data-flow].mobile-ui main #compare #flow-view .full-frame .card-media{height:auto;min-height:0}
+  html[data-flow].mobile-ui main #compare #flow-view .full-frame .card-media>.image-open{flex:0 1 auto}
+  html[data-flow].mobile-ui main #compare #flow-view .full-frame .card-body{margin-block:0}
+}
+/* A phone has a thumb rail. Dock the same control there rather than
+   obscuring the last few words or the pick action of a two-column tile. */
+html[data-flow].mobile-ui #flow-way,
+html[data-flow].mobile-ui .m-nav .lift{display:none}
+html[data-flow].mobile-ui[data-mobile-page=gallery] body:has(#flow-view:not([data-kind=play])) .m-nav{
+  grid-template-columns:repeat(3,minmax(0,1fr)) minmax(52px,.8fr)
+}
+html[data-flow].mobile-ui[data-mobile-page=gallery] body:has(#flow-view:not([data-kind=play])) .m-nav .lift{
+  display:flex;color:var(--primary);font-weight:600;white-space:nowrap;background:none
+}
+html[data-flow].mobile-ui .m-nav .lift:disabled{color:var(--muted)!important;background:none!important;opacity:.7}
+html[data-flow].mobile-ui .m-nav .lift:after{
+  content:"";position:absolute;left:0;top:21%;width:1px;height:58%;background:var(--line)
+}
+html[data-flow].mobile-ui #image-viewer .list-turns{margin-left:auto}
+@media(max-width:365px){
+  html[data-flow].mobile-ui #image-viewer .image-heading{gap:4px}
+  html[data-flow].mobile-ui #image-viewer .viewer-zoom button{padding-inline:6px}
+  html[data-flow].mobile-ui #image-viewer .list-turns{gap:0;font-size:13px}
+  html[data-flow].mobile-ui #image-viewer .list-turns button{width:35px}
+}
+/* In landscape, a portrait is not a reason to squeeze the controls into
+   a portrait-sized dialog. Leave the bottom row free for the term actions. */
+html[data-flow].mobile-ui #image-viewer{
+  width:96vw;--art-height:max(90px,calc(var(--viewer-height) - 56px))
+}
+html[data-flow].mobile-ui #image-viewer .image-heading{padding-block:4px}
+html[data-flow].mobile-ui #image-viewer .image-stage{max-height:var(--art-height)}
+html[data-flow].mobile-ui #image-viewer .image-stage[data-zoom="1"] .image-frame{
+  width:min(100%,calc(var(--art-height) * var(--image-ratio)))
+}
+@media(min-width:550px){
+  html[data-flow].mobile-ui #image-viewer .image-heading h2{
+    min-width:4em;white-space:nowrap;text-overflow:ellipsis;overflow:hidden
+  }
+  html[data-flow].mobile-ui #image-viewer .image-heading .image-close{order:3}
+}
+@media(orientation:landscape) and (max-height:575px){
+  html[data-flow].mobile-ui #image-viewer .image-stage[data-zoom="1"]{
+    display:flex;align-items:center;height:var(--art-height)
+  }
+  html[data-flow].mobile-ui #image-viewer .image-stage[data-zoom="1"] .image-frame{flex:none}
+}

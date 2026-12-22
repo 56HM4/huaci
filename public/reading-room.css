@@ -1,0 +1,154 @@
+
+html{--action:var(--primary);--rule:color-mix(in srgb,var(--ink) 15%,transparent);--thumb:color-mix(in srgb,var(--muted) 46%,transparent)}
+html .middle>.panel-heading>div:first-child{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+html .middle #compare-label{font-size:14px;color:var(--muted);margin:0}
+html .view-tabs{flex-shrink:0}
+html .pool .panel-heading{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+html .pool .panel-heading h2{margin-right:auto}
+#undo{font-family:inherit;white-space:nowrap}
+#save-state{font-size:12px}
+html .scroll{scrollbar-width:thin;scrollbar-color:var(--thumb) transparent;scrollbar-gutter:stable}
+html .scroll:hover{scrollbar-color:var(--muted) transparent}
+html[data-style] .filter[aria-pressed=true]{border-color:var(--rule);box-shadow:inset 3px 0 var(--action);color:var(--ink);background:var(--soft);border-left-color:transparent}
+html[data-style] #compare.gallery .card,html[data-style] #term-detail .card{--term:var(--action)!important}
+html[data-style] #term-detail .card{border:0;background:var(--surface);color:var(--ink);box-shadow:none;outline:0}
+html[data-style] #compare.gallery .card.in-pool{outline:0;background:var(--surface);border:1px solid var(--line)}
+html[data-style] #compare.gallery .card h3,html[data-style] #term-detail .effect b{color:var(--ink)}
+html[data-style] #compare.gallery .card-footer button.add,html[data-style] #term-detail .add{color:var(--action);border:1px solid var(--rule);background:var(--surface);border-radius:6px;padding:7px 10px}
+html[data-style] #compare.gallery .card-footer button.add.checked,html[data-style] #term-detail .add.checked{background:var(--action);color:var(--primary-ink);border-color:var(--action)}
+html[data-style] #compare.gallery .card-footer button.compare-choice{border:0;background:transparent;color:var(--muted)}
+html[data-style] #term-detail .card-title{justify-content:flex-end}
+html #term-detail .compare-tag:empty{display:none}
+html #selected .selection-group summary{background:transparent;color:var(--ink);border-left:0;box-shadow:none}
+html #selected .selection-group summary>span:first-child:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--cat);margin-right:7px}
+#removed-feedback{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--ink);padding:6px 14px;background:var(--soft)}
+#removed-feedback button{color:var(--action);border:0;background:transparent}
+html[data-style] #compare .card.located{outline:2px solid var(--action);outline-offset:-2px}
+html .pool-toolbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 12px}
+#pool-find{flex:1 1 98px;min-width:78px;width:100%;padding:6px 8px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:5px}
+#selected .term-wrap{display:flex;flex-wrap:wrap;align-items:flex-start;gap:5px;padding:3px 1px 9px}
+html #selected .chip{margin:0;display:inline-flex;align-items:stretch;max-width:100%;min-height:30px;border-radius:5px;border:1px solid var(--rule);box-shadow:none;background:var(--surface);overflow:hidden}
+html #selected .chip button{min-width:0;height:auto;width:auto;align-self:stretch;border:0;background:transparent;color:var(--ink);border-radius:0;font:inherit;line-height:1.35}
+html #selected .chip .word{flex:1;text-align:left;white-space:normal;overflow-wrap:anywhere;padding:5px 6px;font-size:13px}
+html #selected .chip [data-locate],html #selected .chip [data-remove]{display:grid;place-items:center;width:24px;min-width:24px;font:15px/1 system-ui;color:var(--muted);padding:0}
+html #selected .chip :is(button:hover,button:focus-visible){background:var(--soft);color:var(--action)}
+html #selected .chip [data-remove]:hover{color:#af4744}
+html #selected.rows .term-wrap{gap:0}
+html #selected.rows .chip{border:0;border-radius:0;border-bottom:1px solid var(--rule);width:100%;background:transparent}
+html #selected.rows .sub-label{flex-basis:100%;font-size:12px;color:var(--muted);padding-top:9px}
+#selected .selection-group summary{align-items:center;font-weight:650}
+.pool-hits{display:flex;align-items:center;justify-content:space-between;margin:0;padding:4px 5px 9px;font-size:12px;color:var(--muted)}
+#return-place{color:var(--primary);white-space:nowrap}
+html [hidden]#return-place,html [hidden]#removed-feedback{display:none}
+html[data-style] #entity-editor .entity-heading{margin:0;border:0;border-bottom:1px solid var(--rule);border-radius:0;box-shadow:none;background:var(--surface);backdrop-filter:none;padding:14px 20px}
+#entity-editor .entity-actions{justify-content:flex-end}
+#entity-editor .entity-field>details>summary{cursor:pointer;color:var(--primary);padding:5px 0}
+#entity-editor .entity-swatches button[aria-pressed=true]{outline:2px solid var(--primary);outline-offset:-2px}
+@media(prefers-reduced-motion:no-preference){
+ .card-footer button,#selected .chip button,#categories button{transition:background .14s,color .14s,transform .14s}
+ .card-footer .checked{animation:ink-settle .18s ease-out}
+ #compare .card.located{animation:read-mark 1.4s ease-out}
+ #term-detail[open]{animation:page-open .14s ease-out}
+ #removed-feedback:not([hidden]){animation:page-open .15s ease-out}
+ @keyframes ink-settle{from{transform:scale(.96)}to{transform:scale(1)}}
+ @keyframes read-mark{from{box-shadow:inset 0 0 0 4px var(--action)}to{box-shadow:inset 0 0 0 0 transparent}}
+ @keyframes page-open{from{opacity:.4;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+}
+
+#pool-group{max-width:100%;flex:1 0 100%;background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:5px 8px;font:inherit}
+#pool-group[hidden]{display:none}
+html #selected .chip [data-remove]{width:32px;min-width:32px;min-height:32px}
+html #selected .chip [data-remove] svg{width:12px;height:12px;pointer-events:none}
+html[data-style] .view-tabs button[aria-pressed=false]{box-shadow:none;background:transparent}
+
+html[data-style] #compare.comparison .card{--term:var(--action)!important;background:var(--surface)}
+
+/* Inspection and navigation share geometry; keep semantic color local to each category. */
+html .image-mode-buttons,.viewer-modes:not([hidden]){display:inline-flex;align-items:center;gap:2px;padding:3px;background:var(--soft);border:1px solid var(--rule);border-radius:8px}
+html .image-mode-buttons button,html .viewer-modes button{border:0;border-radius:5px;padding:5px 10px}
+html .image-mode-buttons button[aria-pressed=false],html .viewer-modes button[aria-pressed=false]{background:transparent;color:var(--muted)}
+html #image-viewer{--viewer-height:calc(96dvh - 70px);--image-ratio:1.333333;width:min(96vw,calc(var(--viewer-height)*var(--image-ratio) + 2px));max-width:96vw}
+html #image-viewer .image-stage{max-height:var(--viewer-height);scrollbar-width:thin}
+html #image-viewer .image-frame{width:100%;aspect-ratio:var(--image-ratio)}
+html #image-viewer .image-heading{gap:5px 8px}
+html #image-viewer .image-heading h2{flex:1;min-width:6em}
+html #image-viewer .viewer-modes:not([hidden]){margin:0;vertical-align:top}
+html .pool .export{position:relative;display:flex;flex-direction:column;max-height:50%;min-height:0;box-sizing:border-box;overflow:auto;padding-top:0}
+html .pool .export>*{flex-shrink:0}
+html .pool .export #output{flex:1 1 auto;min-height:46px;resize:none}
+.output-divider{height:14px;display:grid;place-items:center;cursor:ns-resize;touch-action:none;outline-offset:-2px}
+.output-divider:after{content:"";width:34px;height:3px;border-radius:4px;background:var(--thumb)}
+.output-divider:hover:after,.output-divider:focus-visible:after{background:var(--action)}
+.transfer-list{display:grid;gap:6px;margin:16px 0}
+.transfer-list button{text-align:left;padding:12px 14px;background:var(--surface)}
+.transfer-list b,.transfer-list small{display:block}.transfer-list small{font-size:13px;color:var(--muted);margin-top:4px}
+html #library-pane #categories button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px;align-items:center;line-height:1.35}
+html #library-pane #categories small{font-variant-numeric:tabular-nums;font-weight:500;opacity:.8}
+html[data-style=workbench] #library-pane #categories button:not([aria-pressed=true]):is(:hover,:focus-visible){border-color:var(--cat);background:color-mix(in srgb,var(--cat) 12%,var(--surface));color:var(--cat)}
+html #selected .chip [data-locate]{border-inline-start:1px solid var(--rule)}
+html #selected .chip [data-remove]{border-inline-start:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+html #compare.list.gallery .card{grid-template-columns:minmax(0,34%) minmax(0,1fr)}
+html #compare.list.gallery .card-body{padding:clamp(14px,2cqi,32px);align-items:stretch;gap:8px}
+html #compare.list.gallery .description{margin:0;min-height:0}
+html #compare.list.gallery .card-footer{justify-content:flex-start;gap:16px;margin:4px 0 0}
+.reading-notes{margin:4px 0;max-width:70ch;font-size:14px;line-height:1.55}.reading-notes div{display:grid;grid-template-columns:5em 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--rule)}.reading-notes dt{color:var(--muted)}.reading-notes dd{margin:0;overflow-wrap:anywhere}
+@container(max-width:560px){html #compare.list.gallery .card{display:flex;flex-direction:column}.reading-notes div{grid-template-columns:1fr;gap:1px}}
+/* The object selector is a toolbar; identity and appearance are the editable content. */
+html #entity-editor .entity-tabs{gap:16px;padding:0 20px;border-bottom:1px solid var(--rule)}
+html #entity-editor .entity-tabs button{background:transparent;color:var(--muted);border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 2px;box-shadow:none}
+html #entity-editor .entity-tabs [aria-pressed=true]{color:var(--ink);border-bottom-color:var(--primary);font-weight:700}
+html #entity-editor .entity-target{align-items:flex-end;background:var(--soft);padding:12px 14px;border-radius:8px;margin:0 0 16px}
+html #entity-editor .entity-target label,html #entity-editor .entity-row label{min-width:0;flex:1}
+html #entity-editor .entity-row{padding-bottom:14px;border-bottom:1px solid var(--rule)}
+html #entity-editor .entity-fields{gap:16px 24px}
+html #entity-editor .entity-swatches{gap:5px}
+html #entity-editor .entity-swatches button{border:1px solid transparent;background:transparent;padding:4px 7px 4px 3px;color:var(--ink);border-radius:999px}
+html #entity-editor .entity-swatches button:hover{background:var(--soft)}
+html #entity-editor .entity-swatches button[aria-pressed=true]{background:var(--soft);border-color:var(--primary);outline:0}
+html #entity-editor .entity-swatches i{width:18px;height:18px;border-color:#8887;box-shadow:inset 0 0 0 1px #ffffff20}
+html #entity-editor .entity-body>.entity-fields+details{border-top:1px solid var(--rule);padding-top:12px;margin-top:12px}
+
+/* The preset menu itself opens custom text; do not repeat the same link underneath it. */
+#entity-editor .entity-field:has([data-preset])>details:not([open]){display:none}
+#entity-editor .entity-field:has([data-preset])>details[open]>summary{display:none}
+#entity-editor .entity-field:has([data-preset])>details[open]{padding-top:6px}
+
+/* Chapter and subsection labels stay in document flow. */
+#compare.gallery>.gallery-chapter,#compare.gallery .gallery-part{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-content:start;gap:inherit;min-width:0}
+html[data-style] #compare :is(.gallery-chapter,.gallery-part)>.gallery-group-heading{position:static;align-self:start;align-items:center;flex-wrap:wrap;margin:0;padding:7px 8px;background-color:var(--surface);border-bottom:1px solid var(--rule)}
+html #compare .gallery-template-heading{align-items:center;flex-wrap:wrap}
+html #compare .group-actions{margin-inline-start:auto;display:inline-flex;gap:6px;flex-wrap:wrap;align-items:center}
+html #compare .group-actions button{margin:0;font:inherit;font-size:13px}
+html #compare.gallery .card:not(.located),html[data-style] #compare.gallery .card.in-pool:not(.located){border:1px solid var(--rule);outline:0}
+html #compare.gallery .card-footer button.add.checked{font-weight:650}
+html .pool-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto}
+html .pool-toolbar #pool-group{width:100%;grid-column:1/-1;min-width:0}
+html .pool-toolbar #pool-find{min-width:0}
+#pool-pane{container:pool / inline-size}
+@container pool (min-width:405px){html .pool-toolbar:has(#pool-group:not([hidden])){grid-template-columns:minmax(120px,.85fr) minmax(132px,1.2fr) auto}html .pool-toolbar #pool-group{grid-column:auto}}
+html #image-viewer .image-heading .viewer-modes{margin:0;flex:none}
+html #image-viewer .viewer-zoom{display:inline-flex;gap:2px;align-items:center;padding:2px;border-inline-start:1px solid var(--rule)}
+html #image-viewer .viewer-zoom button{border:0;background:transparent;color:var(--muted)}
+html #image-viewer .viewer-zoom [aria-pressed=true]{color:var(--ink);background:var(--soft);box-shadow:inset 0 0 0 1px var(--rule)}
+html #image-viewer .image-stage[data-zoom="1"]{cursor:zoom-in;touch-action:auto}
+html main.narrow-panes:has(.pane-divider){grid-template-columns:clamp(284px,30vw,320px) minmax(0,1fr)}
+@media(max-width:600px){html main.narrow-panes:has(.pane-divider){grid-template-columns:minmax(0,1fr)}}
+
+#compare.gallery:has(>.gallery-chapter){padding-top:0}
+
+.chapter-part{font:500 13px/1.4 system-ui,sans-serif;color:var(--muted);padding-inline-start:10px;border-inline-start:1px solid var(--rule)}
+#compare.gallery:has(.gallery-chapter){scroll-padding-top:0}
+
+html[data-style=editorial] #reference-dialog figcaption{font-family:var(--display-face);border-top:1px solid var(--line)}
+html[data-style=editorial] .reference-controls button[aria-pressed=true]{color:var(--primary-ink)}
+.reference-scroll{scrollbar-width:thin;scrollbar-color:var(--thumb) transparent}
+.reference-scroll:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+#reference-dialog{overscroll-behavior:contain}
+
+html[data-style] #compare .gallery-part>.section-label{font:550 14px/1.5 system-ui,sans-serif;color:var(--muted);background:none;border-top:0!important;border-bottom:1px solid var(--rule);padding:5px 0 7px}
+html[data-style] #compare .gallery-part>.section-label::before{content:none}
+
+html[data-style][data-theme] #people .person-tabs button[data-person][aria-pressed=true]{background:var(--primary);color:var(--primary-ink);border-color:var(--primary);opacity:1}
+#compare .scope-miss,#compare .other-scope-title{grid-column:1/-1;text-align:start;margin:0}
+#compare .scope-miss{font-size:14px;line-height:1.5;color:var(--muted);padding:10px 0 3px;overflow-wrap:anywhere}
+#compare .other-scope-title{font-size:15px;line-height:1.4;padding:6px 0;border-bottom:1px solid var(--line);color:var(--ink)}
