@@ -2,13 +2,13 @@
 
 **看图找词，选好再复制。** 画词是一本中英双语的 AI 绘画提示词词典，用自己的话就能搜。
 
-**[在线体验](https://huaci-tools.pages.dev/)** · **[下载 ZIP](https://github.com/56HM4/huaci/archive/refs/heads/main.zip)** · [使用指南](使用指南.md) · [定制](定制教程.md)
+**[在线体验](https://huaci-tools.pages.dev/)** · **[下载离线版](https://github.com/56HM4/huaci/releases/download/v2.0.1-share.1/Huaci-2.0.1-Share.zip)** · [使用指南](使用指南.md) · [定制](定制教程.md)
 
 ![同一枝山茶的三种表达：水彩 watercolor、油画 oil painting、植物蓝晒印相 botanical cyanotype photogram。圆窗放大了左侧叶片的同一处叶脉。](docs/camellia.jpg)
 
 **看左边那片叶子。** 水彩透出纸色，油画留下笔触，蓝晒把叶脉留成了一条白线。在画词里搜 `水彩和油画`，点「比较」→「拖线对比」，把分界线来回拖过叶片。[查看拖线示例](docs/compare.jpg)
 
-**在电脑上离线用：** 完整解压 ZIP（约 324 MB），双击 **打开画词.html**。保留同目录的 `public` 文件夹。新版 Chrome 或 Edge 就能运行，无需安装画词、登录或填写密钥。
+**电脑离线用：** 完整解压 `Huaci-2.0.1-Share.zip`（约 324 MB），双击 **打开画词.html**。保留同目录的 `public` 文件夹。用新版 Chrome 或 Edge 即可，无需安装画词或填写密钥。[查看版本说明](https://github.com/56HM4/huaci/releases/tag/v2.0.1-share.1)
 
 ## 试着组合光线和构图
 
@@ -39,7 +39,7 @@ rule of thirds, rim lighting
 
 Huaci is a visual dictionary for AI art prompts. The interface is in Chinese. Search in English or Chinese, compare examples and copy your selection in either language. Huaci does not generate images.
 
-[Try it online](https://huaci-tools.pages.dev/) or [download the ZIP](https://github.com/56HM4/huaci/archive/refs/heads/main.zip), extract the entire folder and open **打开画词.html** in Chrome or Edge. Keep the `public` folder in place.
+[Try it online](https://huaci-tools.pages.dev/) or [download the offline ZIP](https://github.com/56HM4/huaci/releases/download/v2.0.1-share.1/Huaci-2.0.1-Share.zip), extract the entire folder and open **打开画词.html** in Chrome or Edge. Keep the `public` folder in place.
 
 Try `rim lighting`, select **＋**, then choose **English** under **语言** and click **复制提示词** to copy. On narrow screens, open **已选** → **语言与格式** first. The [MIT license](LICENSE) covers the project's code, not its [dictionary and illustrations](CONTENT-LICENSE.md).
 
@@ -48,7 +48,7 @@ Try `rim lighting`, select **＋**, then choose **English** under **语言** and
 <details>
 <summary><strong>开发者：本机预览和修改源码</strong></summary>
 
-源码在 [public/](public/)，用原生 HTML、CSS 和 JavaScript 编写。建议用 Node.js 24 或更新版本。在项目根目录执行以下命令，不需要先安装 npm 依赖：
+[下载 main 分支源码](https://github.com/56HM4/huaci/archive/refs/heads/main.zip)。源码在 [public/](public/)，用原生 HTML、CSS 和 JavaScript 编写。建议用 Node.js 24 或更新版本。在项目根目录执行以下命令，不需要先安装 npm 依赖：
 
 ```sh
 node check.mjs
@@ -63,7 +63,13 @@ node serve.mjs
 
 我希望查词的顺序能倒过来：先认出「就是这个效果」，再知道它叫什么。我把画词做成可以下载和修改的版本，也是希望你觉得「这张图不如我那张贴切」时，能真的把它换掉。
 
-由 [56HM4](https://github.com/56HM4) 发起并维护。如果某个说法没搜到，欢迎在 [Issues](https://github.com/56HM4/huaci/issues) 留下你搜的词和想看到的效果。请不要附上私人草稿或无权分享的图片。
+## 创作与开发
+
+- **[56HM4](https://github.com/56HM4)** 发起并维护画词，负责产品设计、内容策划、审图和最终取舍。
+- **[OpenAI Codex](https://github.com/codex)** 协助设计交互、编写代码和测试，也参与了离线版的制作。
+- **ChatGPT** 参与产品讨论、内容研究和方案评审。
+
+如果某个说法没搜到，欢迎在 [Issues](https://github.com/56HM4/huaci/issues) 留下你搜的词和想看到的效果。遇到使用问题，请写明设备、浏览器、在线版或离线版和复现步骤。请不要附上私人草稿或无权分享的图片。
 
 ## 可以怎样使用和分享？
 
