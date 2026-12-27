@@ -869,8 +869,8 @@
     "parts": [
       {
         "label": "动作",
-        "zh": "A 向前迈步，一只手伸向身后牵住 B 的手。B 顺着牵引转过肩膀和脸，朝向走在前面的 A。",
-        "en": "A steps forward with one arm extended behind them, leading B by the hand. B turns their shoulders and face toward A, following the pull."
+        "zh": "A 向前迈步，一只手伸到身后牵着 B。B 的脚还朝反方向迈，肩膀和脸已经转回来朝向 A。",
+        "en": "A steps forward, reaching back to hold B’s hand. B is still stepping in the opposite direction but turns back to look at A over one shoulder."
       },
       {
         "label": "机位",

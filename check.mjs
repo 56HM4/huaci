@@ -45,7 +45,13 @@ for(const name of assets){
  assert.match(name,/^(images|atlas-assets)\/(?:[\w-]+\/)*[\w.-]+\.webp$/);
  assert(fs.statSync(new URL(name,dir)).size>0,name);
 }
-assert.equal(assets.size,1654);
+assert.equal(assets.size,1657);
+for(const id of ['size-1','size-2','size-3','size-4','optics-9','optics-2']){
+ const t=termMap.get(id);
+ assert.equal(t.image,'images/'+id+'-thumb.webp');
+ assert.equal(t.imageFull,'images/'+id+'-full.webp');
+ assert.equal(getPassages(t)?.kind,'original',id);
+}
 for(const area of ['images','atlas-assets']){
  for(const f of fs.readdirSync(new URL(area+'/',dir),{recursive:true})){
   const name=area+'/'+f.replaceAll('\\','/');
@@ -88,4 +94,4 @@ assert(canDisplay(items[0]));
 assert(!canDisplay({imageStatus:'pending'}));
 assert.throws(()=>appendWords(items,[sample]));
 assert.throws(()=>appendWords([],[{...sample,image:'../bad.jpg'}]));
-console.log('分享版：857 项，751 幅图、106 张词卡；10 个读图练习，1,654 个图片文件。可自配图。');
+console.log('分享版：857 项，751 幅图、106 张词卡；10 个读图练习，1,657 个图片文件。可自配图。');

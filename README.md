@@ -2,13 +2,13 @@
 
 **画词是一本免费的中英双语 AI 绘画提示词图解词典。** 用自己的话搜索，看图比较，再复制选好的提示词。画词不直接生成图片。
 
-**[在线体验](https://huaci-tools.pages.dev/)** · **[下载离线版](https://github.com/56HM4/huaci/releases/download/v2.0.1-share.1/Huaci-2.0.1-Share.zip)** · [B 站视频](https://www.bilibili.com/video/BV1qX23zbE4c/) · [使用指南](使用指南.md) · [个人定制](定制教程.md)
+**[在线体验](https://huaci-tools.pages.dev/)** · **[下载离线版](https://github.com/56HM4/huaci/releases/download/v2.0.2-share.1/Huaci-2.0.2-Share.zip)** · [B 站视频](https://www.bilibili.com/video/BV1qX23zbE4c/) · [使用指南](使用指南.md) · [个人定制](定制教程.md)
 
 ![同一枝山茶的三种表达：水彩 watercolor、油画 oil painting、植物蓝晒印相 botanical cyanotype photogram。圆窗放大了左侧叶片的同一处叶脉。](docs/camellia.jpg)
 
 **看左边那片叶子。** 水彩透出纸色，油画留下笔触，蓝晒把叶脉留成了一条白线。在画词里搜 `水彩和油画`，点「比较」→「拖线对比」，把分界线来回拖过叶片。[查看拖线示例](docs/compare.jpg)
 
-**电脑离线用：** 完整解压 `Huaci-2.0.1-Share.zip`（约 324 MB），双击 **打开画词.html**。保留同目录的 `public` 文件夹。用新版 Chrome 或 Edge 即可，无需安装画词或填写密钥。[查看版本说明](https://github.com/56HM4/huaci/releases/tag/v2.0.1-share.1)
+**电脑离线用：** 完整解压 `Huaci-2.0.2-Share.zip`（约 325 MB），双击 **打开画词.html**。保留同目录的 `public` 文件夹。用新版 Chrome 或 Edge 即可，无需安装画词或填写密钥。[查看版本说明](https://github.com/56HM4/huaci/releases/tag/v2.0.2-share.1)
 
 **想做自己的版本？** 可以给词卡配图、添加自己的光线词条，也可以修改程序并自行部署。[程序代码采用 MIT 许可](LICENSE)，[内置词库和图片另有许可](CONTENT-LICENSE.md)。
 
@@ -30,7 +30,9 @@ rule of thirds, rim lighting
 
 ## 离线分享版里有什么？
 
-**2.0.1 分享版**收录 8 类、857 个主图库条目，其中 751 个有示意图，106 个用中英词卡呈现。145 个场景词的 437 幅图和 58 幅姿态图全部保留。另有 180 条可搜索的人物基础表达，不重复计入主图库。下载包不含生成模型、第三方原作或制作工程。
+这次重画了 10 幅示例，精简了中英文提示词。搜 `景别`，从大特写看到中景，留意狐狸的耳尖、肩头和前腿分别在哪一幅出现。
+
+**2.0.2 分享版**收录 8 类、857 个主图库条目，其中 751 个有示意图，106 个用中英词卡呈现。145 个场景词的 437 幅图和 58 幅姿态图全部保留。另有 180 条可搜索的人物基础表达，不重复计入主图库。下载包不含生成模型、第三方原作或制作工程。
 
 - **随便逛逛：** 从「发现」开始，按「换一批」看新图。用速览挑图，切到精读看说明，也能比较或沉浸看图。10 组读图练习都附图。
 - **遇到词卡：** 部分图片的再分发范围还没确认，离线版不附这些图片，也不联网补图。搜 `木刻` 试试，词卡照样能选词、复制。也可以[换成自己的示例图](定制教程.md)。
@@ -41,7 +43,7 @@ rule of thirds, rim lighting
 
 Huaci is a free visual dictionary for AI art prompts. The interface is in Chinese. Search in English or Chinese, compare examples and copy your selection in either language. Huaci does not generate images.
 
-[Try it online](https://huaci-tools.pages.dev/) or [download the offline ZIP](https://github.com/56HM4/huaci/releases/download/v2.0.1-share.1/Huaci-2.0.1-Share.zip), extract the entire folder and open **打开画词.html** in Chrome or Edge. Keep the `public` folder in place.
+[Try it online](https://huaci-tools.pages.dev/) or [download the offline ZIP](https://github.com/56HM4/huaci/releases/download/v2.0.2-share.1/Huaci-2.0.2-Share.zip), extract the entire folder and open **打开画词.html** in Chrome or Edge. Keep the `public` folder in place.
 
 Try `rim lighting`, select **＋**, then choose **English** under **语言** and click **复制提示词** to copy. On narrow screens, open **已选** → **语言与格式** first. The [MIT license](LICENSE) covers the project's code, not its [dictionary and illustrations](CONTENT-LICENSE.md).
 

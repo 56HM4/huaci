@@ -1,4 +1,9 @@
 import {inspectDraft as inspectPublished,draftOutput as outputPublished,selectionKey,termMap} from './core.js';
+import {publicDefaults20261205} from './dictionary-defaults-20261205.js';
+// Prior dual-person drafts saved the relation, not its wording. Only a new
+// D07 action opts into the revised line; the camera is unchanged.
+const handTurn='atlas.pose.D07';
+const legacyHandTurn=lang=>publicDefaults20261205['pose-card.D07'][lang].replace(/\b[AB]\b/g,a=>a==='A'?'{from}':'{to}');
 import {participates} from './draft-entities.js';
 import {specs,additions} from './pose-terms.js';
 for(const t of additions){if(termMap.has(t.id))throw Error('姿态 ID 重复：'+t.id);termMap.set(t.id,t)}
@@ -77,14 +82,15 @@ export function inspectDraft(raw,map=termMap){
    return {id:x.id,person:x.person,zh:map.get(x.id).zh,en:map.get(x.id).en}
   }),relations:v.relations.map(r=>{
    const s=byId.get(r?.termId);if(!s){require(!r||!own(r,'poseSlots'),'未知关系替换字段');return r}
-   require(s.kind==='relation'&&fields(r,['id','termId','from','to','mode','poseSlots']),'双人关系含未识别的字段');
-   const {poseSlots,...clean}=r;const val=readSlot(s,poseSlots,old);
+   require(s.kind==='relation'&&fields(r,['id','termId','from','to','mode','poseSlots','wording']),'双人关系含未识别的字段');
+   if(own(r,'wording'))require(r.termId===handTurn&&r.wording==='2.0.2','双人动作措辞版本无效');
+   const {poseSlots,wording,...clean}=r;const val=readSlot(s,poseSlots,old);
    if(old&&s.mode==='mutual'&&clean.mode==='directed')clean.mode='mutual';
-   rels.set(r.id,slots(s,val));return clean
+   rels.set(r.id,{poseSlots:slots(s,val),...(wording?{wording}:{})});return clean
   })};
   const report=inspectPublished(base,map);if(!report.draft)return report;
   report.draft.items=report.draft.items.map(x=>items.get(selectionKey(x))||x);
-  report.draft.relations=report.draft.relations.map(r=>rels.has(r.id)?{...r,poseSlots:rels.get(r.id)}:r);
+  report.draft.relations=report.draft.relations.map(r=>rels.has(r.id)?{...r,...rels.get(r.id)}:r);
   report.draft.version=5;report.migrated=old;report.originalVersion=v.version;return report
  }catch(e){return fatal('新版姿态无法无损读取：'+e.message)}
 }
@@ -94,7 +100,7 @@ export function draftOutput(d,lang='zh',format='A'){
  const base=outputPublished({...d,items:d.items.filter(x=>!byId.has(x.id)),relations:d.relations.filter(r=>!byId.has(r.termId))},lang,format);
  const lines=[base];const scene=lang==='zh'?'画面机位：':'Camera: ';
  for(const x of d.items){const s=byId.get(x.id);if(!s)continue;if(x.id===s.camera.id)lines.push(scene+x[lang]);else if(participates({kind:'person',id:x.person},d))lines.push((lang==='zh'?'人物 ':'Person ')+d.people.find(p=>p.id===x.person).label+(lang==='zh'?'：':': ')+x[lang])}
- for(const r of d.relations){const s=byId.get(r.termId);if(!s)continue;const camera=r.termId===s.camera.id;if(!camera&&(!participates({kind:'person',id:r.from},d)||!participates({kind:'person',id:r.to},d)))continue;lines.push((camera?scene:'')+resolve(sentence(s,slotIn(s,r.poseSlots),lang,camera),d,r.from,r.to,lang))}
+ for(const r of d.relations){const s=byId.get(r.termId);if(!s)continue;const camera=r.termId===s.camera.id;if(!camera&&(!participates({kind:'person',id:r.from},d)||!participates({kind:'person',id:r.to},d)))continue;lines.push((camera?scene:'')+resolve(r.termId===handTurn&&!r.wording?legacyHandTurn(lang):sentence(s,slotIn(s,r.poseSlots),lang,camera),d,r.from,r.to,lang))}
  return lines.filter(Boolean).join('\n')
 }
 // One record per binding; a scene-level camera remembers its originating binding
@@ -116,11 +122,12 @@ export function savePose(d,s,{person,to,action=true,view=false,slot=defaultSlot(
  const bs=bindings(d,s),target=bs.find(b=>pair(s,b.from,b.to,person,to));
  if(target&&(!previous||!pair(s,previous.from,previous.to,target.from,target.to))&&(action||view))throw Error('这一人物或组合已有此姿态，请选择已有条目编辑。');
  if(previous&&previous.from===person&&previous.to===to&&previous.action===action&&previous.view===view&&equal(previous.slot,val))return false;
+ const keepWording=s.id===handTurn&&previous?.action&&d.relations.some(r=>r.termId===handTurn&&r.from===previous.from&&r.to===previous.to&&!r.wording);
  if(previous){
   if(rel)d.relations=d.relations.filter(r=>![s.id,s.camera.id].includes(r.termId)||!pair(s,r.from,r.to,previous.from,previous.to));
   else d.items=d.items.filter(x=>!(x.id===s.id&&x.person===previous.from)&&!(x.id===s.camera.id&&cameraOwner(d,x)===previous.from));
  }
- if(rel){for(const part of [action&&s,view&&s.camera].filter(Boolean))d.relations.push({id:'pose_'+crypto.randomUUID(),termId:part.id,from:person,to,mode:s.mode,poseSlots:slots(s,val)})}
+ if(rel){for(const part of [action&&s,view&&s.camera].filter(Boolean))d.relations.push({id:'pose_'+crypto.randomUUID(),termId:part.id,from:person,to,mode:s.mode,poseSlots:slots(s,val),...(part.id===handTurn&&!keepWording?{wording:"2.0.2"}:{})})}
  else{
   if(action)d.items.push(poseItem(s,person,val));
   if(view){d.items=d.items.filter(x=>x.id!==s.camera.id);d.items.push(camItem(s,person,val))}
